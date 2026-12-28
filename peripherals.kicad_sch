@@ -13572,7 +13572,7 @@
 		)
 		(uuid "5ac9e62d-c079-40b6-a7fc-1ad0884db24a")
 	)
-	(text "VCC depends on the power source\nPoE will supply 12 V\nUSB PD will supply 9 V or 15 V\nFor the Nano Fit DC IN we specify 9-20 V"
+	(text "VCC depends on the power source\nUSB PD will supply 9 V or 15 V\nFor the Nano Fit DC IN we specify 9-20 V"
 		(exclude_from_sim no)
 		(at 244.475 160.655 0)
 		(effects
@@ -14127,6 +14127,10 @@
 	(no_connect
 		(at 172.72 48.26)
 		(uuid "40d27958-cba0-4006-a2a4-a63bfbadefbd")
+	)
+	(no_connect
+		(at 113.03 68.58)
+		(uuid "672b1ad7-87c2-4557-808d-b911e2442d64")
 	)
 	(no_connect
 		(at 74.93 232.41)
@@ -16325,16 +16329,6 @@
 			(type default)
 		)
 		(uuid "777831fb-5606-408e-9173-150c067c36d2")
-	)
-	(wire
-		(pts
-			(xy 115.57 68.58) (xy 113.03 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77b7cf6b-3806-427a-a2bf-125a5cc7e885")
 	)
 	(wire
 		(pts
@@ -22588,28 +22582,6 @@
 		(uuid "62e4d3e8-0042-42a7-a944-1dcd20ef4d3d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 111.6004 237.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "DISABLE_POE_DCDC"
-		(shape output)
-		(at 115.57 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "675cf6b8-93a7-408a-a482-984c9665f79d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 137.16 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

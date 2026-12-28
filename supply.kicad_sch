@@ -21974,16 +21974,16 @@
 		(uuid "29dd1497-ce02-40b7-a20e-53b36fc615ba")
 	)
 	(junction
+		(at 38.1 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "30ed6155-9ae8-49fe-a642-1b854613ee8f")
+	)
+	(junction
 		(at 81.28 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "31827deb-36cf-46a0-bd91-2454839f5b55")
-	)
-	(junction
-		(at 71.12 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "340bd16d-74ea-4c69-8527-f3e17c7b0117")
 	)
 	(junction
 		(at 207.01 129.54)
@@ -22004,22 +22004,10 @@
 		(uuid "36cbbe52-453d-4b42-b734-7319b9f34c1f")
 	)
 	(junction
-		(at 50.8 191.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3abe33d4-76eb-4949-a096-68db1db5b906")
-	)
-	(junction
 		(at 81.28 209.55)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3b1c7389-5968-44be-9677-1d25877258c3")
-	)
-	(junction
-		(at 58.42 191.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3c1f442c-6ec3-43d6-b722-1bd54b1242dc")
 	)
 	(junction
 		(at 386.08 121.92)
@@ -22038,12 +22026,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "49ffbd9f-245b-4c38-b5a7-aa623787d385")
-	)
-	(junction
-		(at 50.8 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ae6f06d-e41b-4aec-8c2c-ebec4a74b5fa")
 	)
 	(junction
 		(at 243.84 26.67)
@@ -22098,12 +22080,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f851c5f-8764-4599-b897-70fb8b4d2ce9")
-	)
-	(junction
-		(at 73.66 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "600593b9-01a1-4618-baa9-019eda51f89b")
 	)
 	(junction
 		(at 214.63 198.12)
@@ -22599,16 +22575,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 191.77) (xy 58.42 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05b8e096-24bd-474c-8a77-89bc7d8a2447")
-	)
-	(wire
-		(pts
 			(xy 336.55 134.62) (xy 336.55 143.51)
 		)
 		(stroke
@@ -22806,16 +22772,6 @@
 			(type default)
 		)
 		(uuid "119c6dca-a53d-4830-8561-211bc57bc349")
-	)
-	(wire
-		(pts
-			(xy 58.42 190.5) (xy 58.42 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12180db1-1fff-4a17-8242-24bb61b2c9ad")
 	)
 	(wire
 		(pts
@@ -23206,16 +23162,6 @@
 			(type default)
 		)
 		(uuid "2c117a9c-79aa-48d1-ba4f-143223aa1892")
-	)
-	(wire
-		(pts
-			(xy 63.5 173.99) (xy 63.5 172.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c1b67f3-69ae-4b6e-99e9-ff613b09e10c")
 	)
 	(wire
 		(pts
@@ -23909,16 +23855,6 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 191.77) (xy 50.8 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bb38aea-1589-4647-8ac1-62f63f7eefe2")
-	)
-	(wire
-		(pts
 			(xy 50.8 144.78) (xy 50.8 147.32)
 		)
 		(stroke
@@ -23946,16 +23882,6 @@
 			(type default)
 		)
 		(uuid "4cb2c31b-6e93-42d3-8943-d55941003a92")
-	)
-	(wire
-		(pts
-			(xy 50.8 176.53) (xy 58.42 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d0c9360-c384-4113-a812-714199ccee36")
 	)
 	(wire
 		(pts
@@ -24089,16 +24015,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 184.15) (xy 71.12 191.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54fcd043-2cf9-4a5f-af8a-5fa096aad8e3")
-	)
-	(wire
-		(pts
 			(xy 273.05 187.96) (xy 283.21 187.96)
 		)
 		(stroke
@@ -24146,16 +24062,6 @@
 			(type default)
 		)
 		(uuid "56939c6e-73ce-4d44-8ddf-7ec116379f4c")
-	)
-	(wire
-		(pts
-			(xy 63.5 176.53) (xy 71.12 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57472203-587e-4f07-b4c5-ac57ee25c96b")
 	)
 	(wire
 		(pts
@@ -24249,16 +24155,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 184.15) (xy 52.07 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bb69302-f2a6-4ca9-89f4-61fb10d31d36")
-	)
-	(wire
-		(pts
 			(xy 274.32 154.94) (xy 274.32 149.86)
 		)
 		(stroke
@@ -24266,16 +24162,6 @@
 			(type default)
 		)
 		(uuid "5c1420ca-d862-430b-9305-febe9879b9a7")
-	)
-	(wire
-		(pts
-			(xy 73.66 193.04) (xy 73.66 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c3c5d1c-58f8-4c14-91c6-655f862dfb2d")
 	)
 	(wire
 		(pts
@@ -24416,16 +24302,6 @@
 			(type default)
 		)
 		(uuid "65946885-07e6-4974-90f6-138dbae5ab18")
-	)
-	(wire
-		(pts
-			(xy 50.8 191.77) (xy 50.8 194.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65a67442-614a-4a3a-8406-874139bd2dca")
 	)
 	(wire
 		(pts
@@ -24599,16 +24475,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 193.04) (xy 73.66 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ceb37c6-67bc-4cf7-a358-9ad6dffa6401")
-	)
-	(wire
-		(pts
 			(xy 374.65 143.51) (xy 363.22 143.51)
 		)
 		(stroke
@@ -24696,6 +24562,16 @@
 			(type default)
 		)
 		(uuid "7442df32-45f0-4d7a-8955-85098a196063")
+	)
+	(wire
+		(pts
+			(xy 38.1 125.73) (xy 45.72 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "748b88cc-f7ff-4f90-a0b9-4f613beb155e")
 	)
 	(wire
 		(pts
@@ -24909,16 +24785,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 165.1) (xy 81.28 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e30deae-6f61-4ae4-beba-c2bf6625a2fe")
-	)
-	(wire
-		(pts
 			(xy 226.06 49.53) (xy 236.22 49.53)
 		)
 		(stroke
@@ -25056,16 +24922,6 @@
 			(type default)
 		)
 		(uuid "880f22f9-94aa-4a44-85ed-2b503b653655")
-	)
-	(wire
-		(pts
-			(xy 73.66 173.99) (xy 73.66 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88a5659b-36c6-462b-adb0-55c415d0c331")
 	)
 	(wire
 		(pts
@@ -25256,16 +25112,6 @@
 			(type default)
 		)
 		(uuid "9447f9a5-5723-48f4-bbe8-5c37392ef092")
-	)
-	(wire
-		(pts
-			(xy 67.31 165.1) (xy 71.12 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "958b8c84-de4c-4a4b-b0a6-6d7524b1651b")
 	)
 	(wire
 		(pts
@@ -25489,16 +25335,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 184.15) (xy 69.85 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9faea2ef-a839-489e-abd9-a9b536a0bbf3")
-	)
-	(wire
-		(pts
 			(xy 63.5 146.05) (xy 73.66 146.05)
 		)
 		(stroke
@@ -25536,16 +25372,6 @@
 			(type default)
 		)
 		(uuid "a5369de1-06db-49bf-a57a-f84a1455ca40")
-	)
-	(wire
-		(pts
-			(xy 50.8 191.77) (xy 50.8 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a727b5ac-e7a9-4e73-8473-aa889d7514fd")
 	)
 	(wire
 		(pts
@@ -25696,16 +25522,6 @@
 			(type default)
 		)
 		(uuid "afcb3f6f-2bfb-4461-9868-068d96cd0e24")
-	)
-	(wire
-		(pts
-			(xy 50.8 199.39) (xy 50.8 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b08fb22b-a8d5-4687-9d6a-7822116f630e")
 	)
 	(wire
 		(pts
@@ -25977,16 +25793,6 @@
 		)
 		(uuid "bead58a5-ab4c-4c82-a51e-4448db1696fa")
 	)
-	(wire
-		(pts
-			(xy 73.66 199.39) (xy 73.66 200.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfb2b1e1-ede9-4de5-982c-e3e9202c47f0")
-	)
 	(polyline
 		(pts
 			(xy 289.56 50.8) (xy 407.67 50.8)
@@ -26249,16 +26055,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 176.53) (xy 71.12 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caed3ccd-e1b8-4c5e-b060-ff5ffde51fa5")
-	)
-	(wire
-		(pts
 			(xy 190.5 49.53) (xy 194.31 49.53)
 		)
 		(stroke
@@ -26346,16 +26142,6 @@
 			(type default)
 		)
 		(uuid "ce9bf39d-2cea-4d32-a86d-8a4df913e786")
-	)
-	(wire
-		(pts
-			(xy 58.42 176.53) (xy 58.42 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf45f66a-5b24-48fa-bec7-1857d34203dd")
 	)
 	(wire
 		(pts
@@ -26456,16 +26242,6 @@
 			(type default)
 		)
 		(uuid "d54046dc-0eb3-4072-b001-c45a70c521a1")
-	)
-	(wire
-		(pts
-			(xy 48.26 165.1) (xy 50.8 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5db7a75-8573-40b4-939a-b608c55a674a")
 	)
 	(wire
 		(pts
@@ -26639,16 +26415,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 173.99) (xy 73.66 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e216c3ce-6a68-441b-9d76-9cfe5a34edd7")
-	)
-	(wire
-		(pts
 			(xy 374.65 143.51) (xy 374.65 144.78)
 		)
 		(stroke
@@ -26696,16 +26462,6 @@
 			(type default)
 		)
 		(uuid "e4f2ada7-c4df-4f0c-a5d4-8de8dcb48c43")
-	)
-	(wire
-		(pts
-			(xy 50.8 165.1) (xy 54.61 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e61d2dad-7bde-4040-965e-5841ddf968e0")
 	)
 	(wire
 		(pts
@@ -26829,16 +26585,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 165.1) (xy 50.8 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eedb9102-b356-411b-9856-fcb5a607e992")
-	)
-	(wire
-		(pts
 			(xy 355.6 36.83) (xy 355.6 38.1)
 		)
 		(stroke
@@ -26949,16 +26695,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 176.53) (xy 63.5 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1a4558a-10d6-4fee-aa01-5645b034581f")
-	)
-	(wire
-		(pts
 			(xy 241.3 251.46) (xy 241.3 252.73)
 		)
 		(stroke
@@ -26976,16 +26712,6 @@
 			(type default)
 		)
 		(uuid "f27052d8-7e72-484e-8efc-35e4d200e3df")
-	)
-	(wire
-		(pts
-			(xy 63.5 190.5) (xy 63.5 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f373f8ec-7923-4103-bfc2-786735de2944")
 	)
 	(wire
 		(pts
@@ -29887,29 +29613,6 @@
 		(uuid "93b4cd05-01e3-4884-bd67-083f48cf91fb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.0025 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "POE_OUTPUT"
-		(shape input)
-		(at 48.26 165.1 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a9c641df-233b-4576-9a99-3427bbf6b326")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.361 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36902,169 +36605,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroResistors0402:R_10k_0402")
-		(at 73.66 199.39 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "40075b71-695a-4605-97b0-1773e0133e29")
-		(property "Reference" "R255"
-			(at 74.93 195.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "R_10k_0402"
-			(at 86.36 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 88.9 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/cr.pdf"
-			(at 91.44 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 73.66 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Bourns"
-			(at 96.52 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MPN" "CR0402-FX-1002GLF"
-			(at 93.98 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Val" "10k"
-			(at 74.93 198.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 99.06 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 101.6 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 83.82 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "7cab76cc-f1a3-4736-bf3d-ccc01137aec4")
-		)
-		(pin "2"
-			(uuid "919dbbdf-af57-47f7-b41a-77626791afa6")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "R255")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroResistors0402:R_0R_0402")
 		(at 248.92 76.2 0)
 		(mirror y)
@@ -37236,115 +36776,6 @@
 			(project "jetson-orin-baseboard"
 				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
 					(reference "R183")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicropower:GND")
-		(at 73.66 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4237e979-814f-4130-8312-0b542c2b0d86")
-		(property "Reference" "#PWR0310"
-			(at 73.66 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "GND"
-			(at 73.66 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 82.55 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 82.55 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 73.66 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 82.55 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 82.55 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "da294ffa-fb02-4dcc-b4bd-9e784fc753b5")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "#PWR0310")
 					(unit 1)
 				)
 			)
@@ -40704,146 +40135,6 @@
 			(project "jetson-orin-baseboard"
 				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
 					(reference "R254")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroTransistorsFETsMOSFETsSingle:SSM3J332R")
-		(at 63.5 172.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "63cd3c07-e116-4b34-9590-6207345a82a7")
-		(property "Reference" "Q16"
-			(at 60.96 158.75 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SSM3J332R"
-			(at 66.04 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:SOT-23-3"
-			(at 68.58 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/408/SSM3J332R_datasheet_en_20181015-1150575.pdf"
-			(at 71.12 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SSM3J332R,LF"
-			(at 60.96 161.29 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "Toshiba"
-			(at 76.2 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 78.74 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 81.28 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "0f34ee45-7a1d-4378-9d25-5bdbd119a39d")
-		)
-		(pin "2"
-			(uuid "ad177ca5-147f-4a32-ad1f-93260b069626")
-		)
-		(pin "3"
-			(uuid "4cfd0e12-d7b9-4f72-930e-36d807e52e3b")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "Q16")
 					(unit 1)
 				)
 			)
@@ -49561,169 +48852,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroResistors0402:R_10k_0402")
-		(at 50.8 199.39 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b4e825fe-15d5-4cf1-97f7-c5b9506d34e8")
-		(property "Reference" "R251"
-			(at 52.07 195.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "R_10k_0402"
-			(at 63.5 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:R_0402_1005Metric"
-			(at 66.04 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/cr.pdf"
-			(at 68.58 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Bourns"
-			(at 73.66 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "MPN" "CR0402-FX-1002GLF"
-			(at 71.12 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Val" "10k"
-			(at 52.07 198.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify right)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 76.2 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 78.74 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Tolerance" "1%"
-			(at 60.96 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "b754d138-11ea-4e96-9e6c-648f8ee8947c")
-		)
-		(pin "2"
-			(uuid "cbfd0d0d-6bb5-4eba-91b9-7c0771b107de")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "R251")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicroResistors0402:R_100k_0402")
 		(at 254 245.11 0)
 		(mirror x)
@@ -52018,156 +51146,6 @@
 		)
 	)
 	(symbol
-		(lib_id "antmicroTransistorsBipolarArrays:BCM857BS-7-F")
-		(at 69.85 184.15 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c5d0356f-41a1-444d-8cad-0d6c444a5f04")
-		(property "Reference" "Q14"
-			(at 53.975 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Value" "BCM857BS-7-F"
-			(at 46.99 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:SOT-363"
-			(at 46.99 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/BCM857BS.pdf"
-			(at 46.99 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 69.85 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BCM857BS-7-F"
-			(at 53.975 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 46.99 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 46.99 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 46.99 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "a52f9a8a-7230-4601-95b7-5de021a8cd85")
-		)
-		(pin "2"
-			(uuid "da060a7f-999a-4226-8d15-51d2509bc0ff")
-		)
-		(pin "3"
-			(uuid "e6cb14b4-052f-40e5-b266-77505710616f")
-		)
-		(pin "4"
-			(uuid "ee032717-12f8-4279-adee-adc1066d3dd4")
-		)
-		(pin "5"
-			(uuid "1e549be7-786c-4fe4-9f2e-4ff6a7b3f327")
-		)
-		(pin "6"
-			(uuid "37ec1f66-fb57-4287-989d-10e6df691ff3")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "Q14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "antmicropower:GND")
 		(at 313.69 213.36 0)
 		(unit 1)
@@ -52907,115 +51885,6 @@
 			(project "jetson-orin-baseboard"
 				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
 					(reference "TP53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicropower:GND")
-		(at 50.8 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd38c12a-e163-4444-a1c7-8f88054938cf")
-		(property "Reference" "#PWR0290"
-			(at 50.8 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 204.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.69 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.69 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 59.69 208.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 59.69 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "d57bc7cc-a0f1-4db0-ae82-dee79a1dd5de")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
-					(reference "#PWR0290")
 					(unit 1)
 				)
 			)
@@ -58924,6 +57793,83 @@
 			(project "jetson-orin-baseboard"
 				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
 					(reference "U48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "antmicropower:PWR_FLAG")
+		(at 45.72 125.73 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f325dc56-608f-4e9c-a017-660f3fb3ec46")
+		(property "Reference" "#FLG0900"
+			(at 45.72 127.635 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 45.72 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "48b2079c-5712-4fa6-af93-afe6e73cd166")
+		)
+		(instances
+			(project "jetson-orin-baseboard"
+				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/59bef8df-3171-4033-8c33-797c4a36c09c"
+					(reference "#FLG0900")
 					(unit 1)
 				)
 			)

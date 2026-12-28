@@ -1026,23 +1026,7 @@
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": {
-      "Net-(D12-Pad1)": [
-        "PoE"
-      ],
-      "Net-(D12-Pad2)": [
-        "PoE"
-      ],
-      "Net-(D15-A)": [
-        "PoE"
-      ],
-      "Net-(J6-P4)": [
-        "PoE"
-      ],
-      "Net-(R155-Pad2)": [
-        "PoE"
-      ]
-    },
+    "netclass_assignments": null,
     "netclass_patterns": [
       {
         "netclass": "100Ohm-diff_HDMI",
