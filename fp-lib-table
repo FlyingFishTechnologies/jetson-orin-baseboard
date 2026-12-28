@@ -1,3 +1,5 @@
 (fp_lib_table
   (version 7)
+  (lib (name "antmicro-footprints")(type "KiCad")(uri "${KIPRJMOD}/lib/antmicro-footprints.pretty")(options "")(descr "Exported from the board"))
+  (lib (name "jetson-orin-baseboard-footprints")(type "KiCad")(uri "${KIPRJMOD}/lib/jetson-orin-baseboard-footprints.pretty")(options "")(descr "Exported from the board"))
 )
