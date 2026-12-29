@@ -2964,7 +2964,7 @@
 	(pad "19" thru_hole circle
 		(at -2.136 5.85)
 		(size 2.1 2.1)
-		(drill 1.6)
+		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "927cd7c3-f50f-4792-a6bc-65a792b1ac27")
@@ -2972,7 +2972,7 @@
 	(pad "20" thru_hole circle
 		(at 13.563 5.85)
 		(size 2.1082 2.1082)
-		(drill 1.6002)
+		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "cb8fe1fe-0d13-466a-8f0e-8820fdb3a554")

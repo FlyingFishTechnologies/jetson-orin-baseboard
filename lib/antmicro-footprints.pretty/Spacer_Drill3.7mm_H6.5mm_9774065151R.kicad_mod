@@ -533,7 +533,7 @@
 	(pad "1" thru_hole circle
 		(at 0 0)
 		(size 6 6)
-		(drill 3.7)
+		(drill 4.3)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "49a0ea29-46de-489a-8f35-e55d3a31ee50")

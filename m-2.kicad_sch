@@ -23623,7 +23623,7 @@
 				)
 			)
 		)
-		(property "Value" "Bus_M.2_2199230-6"
+		(property "Value" "Bus_M.2_AS0BC21-S40BE-7H"
 			(at 237.49 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -23649,7 +23649,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/usa-en/product-2199230-6.datasheet.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C410527.html"
 			(at 237.49 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -23673,7 +23673,7 @@
 				)
 			)
 		)
-		(property "MPN" "2199230-6 "
+		(property "MPN" "AS0BC21-S40BE-7H"
 			(at 207.01 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23684,7 +23684,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity"
+		(property "Manufacturer" "Foxconn"
 			(at 237.49 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -23721,6 +23721,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C410527"
+			(at 191.77 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"

@@ -25819,7 +25819,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 383.54 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -25845,7 +25845,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 383.54 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -25869,7 +25869,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 383.54 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -25882,7 +25882,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 377.19 217.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25918,6 +25918,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 368.3 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -25956,7 +25967,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 383.54 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -25982,7 +25993,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 383.54 243.84 0)
 			(hide yes)
 			(show_name no)
@@ -26006,7 +26017,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 383.54 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -26019,7 +26030,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 377.19 229.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26055,6 +26066,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 368.3 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -26093,7 +26115,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 383.54 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -26119,7 +26141,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 383.54 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -26143,7 +26165,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 383.54 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -26156,7 +26178,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 377.19 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26192,6 +26214,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 368.3 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -26230,7 +26263,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 383.54 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -26256,7 +26289,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 383.54 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -26280,7 +26313,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 383.54 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -26293,7 +26326,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 377.19 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26329,6 +26362,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 368.3 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
