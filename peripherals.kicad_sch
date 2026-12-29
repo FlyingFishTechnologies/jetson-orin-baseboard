@@ -28587,6 +28587,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2687851"
+			(at 35.56 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "52db8929-9193-4fb0-987b-88db0e313e09")
 		)

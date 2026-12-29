@@ -31804,7 +31804,7 @@
 				)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 378.46 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -31830,7 +31830,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 378.46 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -31854,7 +31854,7 @@
 				)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 353.06 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31902,6 +31902,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 342.9 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -34009,7 +34020,7 @@
 				)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 378.46 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -34035,7 +34046,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 378.46 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -34059,7 +34070,7 @@
 				)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 353.06 233.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34107,6 +34118,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 342.9 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"

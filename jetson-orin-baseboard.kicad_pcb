@@ -387043,6 +387043,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2687851"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5668115d-a13d-4055-b1ab-a689f48c1a0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/15ee98f5-0502-4a19-a78a-29665661df6c")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -418939,6 +418951,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2687851"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b95a9818-0a3c-4032-902c-5ab5c51d2311")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/26ea78c9-3bbc-491d-8ef9-9ff7a4dc3ea4")
@@ -986370,7 +986394,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 0 -2.2 180)
 			(layer "B.Fab")
 			(uuid "229c8c1c-56ce-4592-8f6a-ea841e743f65")
@@ -986382,7 +986406,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -986432,7 +986456,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -986495,6 +986519,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8b2ccb9-15c6-481c-bae2-b6075b8bc5ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/f2b399c8-2915-4657-a984-d0e81f5f5984")
@@ -987266,6 +987302,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2687851"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cac07ac3-6aed-4709-9586-a5f53fea931c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/9000fece-b030-40d7-91d2-f425877503d3")
@@ -1135187,7 +1135235,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 0 -2.2 270)
 			(layer "B.Fab")
 			(uuid "4f5229cf-32bf-428d-a5ad-12765078b162")
@@ -1135199,7 +1135247,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1135249,7 +1135297,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 146.79 13.19 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1135312,6 +1135360,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d6a8411-9b10-403c-8fd1-1e0f37f25fa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/b55aab3f-c25a-437c-a900-e01550e2dfbb")
@@ -1252486,7 +1252546,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 0 -2.2 270)
 			(layer "B.Fab")
 			(uuid "16223f3f-728f-4b02-8ee6-70e144fc85e6")
@@ -1252498,7 +1252558,7 @@
 				(justify left bottom mirror)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1252548,7 +1252608,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 237.8025 -40.1975 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -1252611,6 +1252671,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "019e2419-799a-4ff3-adfd-bf180adbe1f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/e15a4fba-9b13-44ac-8c8d-d267bb70c732")
