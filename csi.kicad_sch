@@ -26373,7 +26373,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R_4x2k2_0201_array"
+		(property "Value" "R_4x2k2_0402_array"
 			(at 49.53 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26386,7 +26386,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:R_Array_4x0201_Panasonic_EXB18V"
+		(property "Footprint" "antmicro-footprints:R_Array_4x0402"
 			(at 54.61 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26399,7 +26399,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C326864.html"
 			(at 57.15 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26423,7 +26423,7 @@
 				)
 			)
 		)
-		(property "MPN" "EXB-18V222JX"
+		(property "MPN" "YC124-JR-072K2L"
 			(at 59.69 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26436,7 +26436,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer" "Panasonic"
+		(property "Manufacturer" "YAGEO"
 			(at 62.23 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -26485,6 +26485,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C326864"
+			(at 41.91 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -34372,7 +34383,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "R_4x2k2_0201_array"
+		(property "Value" "R_4x2k2_0402_array"
 			(at 86.36 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -34385,7 +34396,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:R_Array_4x0201_Panasonic_EXB18V"
+		(property "Footprint" "antmicro-footprints:R_Array_4x0402"
 			(at 91.44 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -34398,7 +34409,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/AOC0000/AOC0000C14.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C326864.html"
 			(at 93.98 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -34422,7 +34433,7 @@
 				)
 			)
 		)
-		(property "MPN" "EXB-18V222JX"
+		(property "MPN" "YC124-JR-072K2L"
 			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -34435,7 +34446,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer" "Panasonic"
+		(property "Manufacturer" "YAGEO"
 			(at 99.06 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -34484,6 +34495,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C326864"
+			(at 78.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
