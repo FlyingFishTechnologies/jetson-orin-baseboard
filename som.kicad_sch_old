@@ -25839,12 +25839,6 @@
 		(uuid "b601c8f5-cb70-4bdf-86e3-ebf800a97286")
 	)
 	(junction
-		(at 41.91 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce9792a8-2824-48d4-8d35-4334969e913c")
-	)
-	(junction
 		(at 71.12 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -27012,16 +27006,6 @@
 		)
 		(uuid "6a4d0f5b-c3da-4878-ada7-28024e204c61")
 	)
-	(wire
-		(pts
-			(xy 16.51 146.05) (xy 26.67 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cca74e7-444b-4e92-8578-362784df44f1")
-	)
 	(polyline
 		(pts
 			(xy 12.7 67.31) (xy 139.7 67.31)
@@ -27624,16 +27608,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 146.05) (xy 41.91 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad7b1119-e238-4e83-88db-5f9d8cc56a1e")
-	)
-	(wire
-		(pts
 			(xy 365.76 139.7) (xy 375.92 139.7)
 		)
 		(stroke
@@ -27691,16 +27665,6 @@
 			(type default)
 		)
 		(uuid "b33b29bb-20eb-40f3-a2ee-7ceab57f2616")
-	)
-	(wire
-		(pts
-			(xy 16.51 146.05) (xy 16.51 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4cd8390-59eb-4946-a2cd-f3193af7493a")
 	)
 	(wire
 		(pts
@@ -33924,29 +33888,6 @@
 			)
 		)
 	)
-	(global_label "3V3_STDB"
-		(shape input)
-		(at 16.51 143.51 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e3f94314-49c7-41fd-9214-7143e22807cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 16.51 131.3325 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "SPI1_MOSI"
 		(shape output)
 		(at 194.31 113.03 0)
@@ -34581,6 +34522,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 278.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -35539,6 +35491,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C696814"
+			(at 46.99 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc4ed2d5-f349-4c01-8f24-9b81197d24f3")
 		)
@@ -35925,6 +35888,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C221676"
+			(at 113.03 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5282f051-a760-4aed-82d0-6d7006307f46")
 		)
@@ -36112,7 +36086,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Battery_Holder_MS621FE-FL11E"
+		(property "Value" "Battery_Holder_CR2032_BS-02-A1AJ010"
 			(at 59.69 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -36125,7 +36099,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "antmicro-footprints:MS621FE-FL11E"
+		(property "Footprint" "antmicro-footprints:BatteryHolder_CR2032_MYOUNG_BS-02-A1AJ010"
 			(at 59.69 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -36138,7 +36112,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.sii.co.jp/en/me/datasheets/ms-rechargeable/ms621fe/"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5239862.html"
 			(at 59.69 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -36162,7 +36136,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Seiko Instruments"
+		(property "Manufacturer" "MYOUNG"
 			(at 59.69 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -36175,7 +36149,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "MS621FE-FL11E"
+		(property "MPN" "BS-02-A1AJ010"
 			(at 38.1 159.385 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36211,6 +36185,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C5239862"
+			(at 41.91 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -36350,6 +36335,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 276.86 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -37269,6 +37265,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 365.76 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -38228,6 +38235,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 91.44 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ae24e19c-3675-4121-8b1b-6a03b12e0d60")
 		)
@@ -38365,6 +38383,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 367.03 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -39791,6 +39820,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 74.93 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ffd85fa6-d590-4130-a1e0-76f429c479f5")
 		)
@@ -39801,142 +39841,6 @@
 			(project "jetson-orin-baseboard"
 				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/68b67bb9-703f-4397-bb09-4d44d3a917ad"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "antmicroDiodesRectifiersSingle:RB521S30T1G")
-		(at 31.75 146.05 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "696faca9-8245-4578-97b4-b51890734a48")
-		(property "Reference" "D34"
-			(at 29.21 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RB521S30T1G"
-			(at 8.89 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" "antmicro-footprints:SOD-523"
-			(at 8.89 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/rb521s30t1-d.pdf"
-			(at 8.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Description" ""
-			(at 31.75 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RB521S30T1G"
-			(at 29.21 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer" "ON Semiconductor"
-			(at 8.89 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Author" "Antmicro"
-			(at 8.89 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "License" "Apache-2.0"
-			(at 8.89 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(justify left bottom)
-			)
-		)
-		(pin "1"
-			(uuid "f95d2abf-c0a0-4e5d-a868-6035413e310d")
-		)
-		(pin "2"
-			(uuid "91c09f6c-1fe6-49eb-b6d6-e34ccbade0eb")
-		)
-		(instances
-			(project "jetson-orin-baseboard"
-				(path "/4b393452-b11e-416e-bc83-918ae3cab2f1/68b67bb9-703f-4397-bb09-4d44d3a917ad"
-					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -40102,6 +40006,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 60.96 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -40363,7 +40278,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 167.64 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -40389,7 +40304,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 167.64 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -40413,7 +40328,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 167.64 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -40426,7 +40341,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 161.29 267.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40462,6 +40377,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 152.4 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -40708,6 +40634,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 64.77 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -41736,6 +41673,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 189.23 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -42872,6 +42820,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fe201463-0043-44ac-ac57-f3f060882eb1")
 		)
@@ -43183,6 +43142,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 281.94 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -43569,6 +43539,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 41.91 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b8f972e-5ba8-41ca-b40e-3c75dca09ad5")
 		)
@@ -43909,6 +43890,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 115.57 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc06825f-626c-41f9-bb72-6db9748030fe")
 		)
@@ -43946,7 +43938,7 @@
 				)
 			)
 		)
-		(property "Value" "NTS0102_XSON"
+		(property "Value" "NTB0102_XSON"
 			(at 101.6 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -43972,7 +43964,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "http://www.farnell.com/datasheets/1760723.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C5190552.html"
 			(at 101.6 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -43996,7 +43988,7 @@
 				)
 			)
 		)
-		(property "MPN" "NTS0102GT"
+		(property "MPN" "NTB0102GT"
 			(at 76.2 245.745 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44044,6 +44036,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C5190552"
+			(at 66.04 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -44200,6 +44203,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C3705129"
+			(at 105.41 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -44738,6 +44752,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 74.93 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97222d29-d287-4957-978a-550b00c54af1")
 		)
@@ -44914,6 +44939,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C696814"
+			(at 38.1 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9080cfef-9158-42c3-83bd-dc74b3172019")
 		)
@@ -44953,7 +44989,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Spacer_Drill3.7mm_H6.5mm_9774065151R"
+		(property "Value" "Spacer_Drill4.3mm_H6.5mm_SMTSO2565CTJ"
 			(at 167.64 283.21 0)
 			(hide yes)
 			(show_name no)
@@ -44979,7 +45015,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/9774065151R.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2916327.html"
 			(at 167.64 288.29 0)
 			(hide yes)
 			(show_name no)
@@ -45003,7 +45039,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
+		(property "Manufacturer" "Sinhoo"
 			(at 167.64 290.83 0)
 			(hide yes)
 			(show_name no)
@@ -45016,7 +45052,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MPN" "9774065151R"
+		(property "MPN" "SMTSO2565CTJ"
 			(at 161.29 274.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45052,6 +45088,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2916327"
+			(at 152.4 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -45224,6 +45271,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 29.21 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "37ee41f9-d621-4b5b-b299-b88eaded46f6")
 		)
@@ -45361,6 +45419,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 193.04 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"
@@ -46430,6 +46499,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 281.94 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5304e037-f24e-423b-ad68-90c5de315e20")
 		)
@@ -46703,6 +46783,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 55.88 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "245"

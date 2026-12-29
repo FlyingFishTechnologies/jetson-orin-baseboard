@@ -4896,6 +4896,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 218.44 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "49f8e4cd-f5d6-4a46-a270-9d8750dd88ff")
 		)
@@ -5058,6 +5069,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 218.44 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -5237,6 +5259,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 210.82 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "004f9fc9-9f3b-4601-8ad9-9780da01e899")
 		)
@@ -5273,7 +5306,7 @@
 				)
 			)
 		)
-		(property "Value" "Bus_RJ45_5-2337992-8"
+		(property "Value" "Bus_RJ45_LPJG0926HENL"
 			(at 220.98 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5299,7 +5332,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Customer+Drawing%7F5-2337992-8%7FA%7Fpdf%7FEnglish%7FENG_CD_5-2337992-8_A.pdf%7F5-2337992-8"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C22457393.html"
 			(at 220.98 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5323,7 +5356,7 @@
 				)
 			)
 		)
-		(property "MPN" "5-2337992-8"
+		(property "MPN" "LPJG0926HENL"
 			(at 196.215 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,7 +5367,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TE Connectivity"
+		(property "Manufacturer" "LINK-PP"
 			(at 220.98 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5371,6 +5404,17 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C22457393"
+			(at 185.42 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -5602,6 +5646,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C597086"
+			(at 179.07 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -5876,6 +5931,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 220.98 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
