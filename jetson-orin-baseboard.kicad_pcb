@@ -407,6 +407,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e1ca48f-c902-4dc8-84ff-ac918c8bc9dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/e103bd36-41d4-4dc1-b62a-dc20ddc3bb95")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -1457,6 +1469,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "717df0c6-9df8-4068-a0ca-54aa1a473046")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/30b1b4c8-32d3-4649-8a92-29104608fff7")
@@ -7179,6 +7203,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b8717ab-0e00-4bf4-a518-e7725e629e72")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/a04014e0-d979-4a4e-9f9b-54d59704ce02")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -7529,6 +7565,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C253507"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a7e8e26-e3f4-4e93-91f9-181bd9eb6e7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/80dec142-7eb4-4891-9e67-771a2c59aeb3")
@@ -7901,6 +7949,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a570a216-8a28-4f24-a4cc-6d8789330b07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/6b2a6764-65f9-4b9a-a239-46ecffaff7da")
@@ -14983,6 +15043,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e66a66a-5c3a-4a22-aeb9-52bb6cb6095d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/4cf4d860-1143-45ef-9f0d-65e82afd9e47")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -15317,6 +15389,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11a38a48-baa2-40e9-a833-9968535fefb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/bf103660-a1c7-4212-a2fd-0ad259a1f4a4")
@@ -18654,6 +18738,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b76c0827-15ef-4bd3-9af3-0c521ced44c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/29acdbf6-e6cd-4734-afb4-810e17d9d15e")
@@ -24632,6 +24728,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d702b405-0143-437a-b78c-c2ea8eedad0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/7063856a-a216-4126-b710-b7336be09312")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -24956,6 +25064,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C43557"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36d20464-a28e-4f66-b1a2-1ea59536829b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/bc51ea60-5c4f-4ce8-b70c-c97ba802266b")
@@ -25963,6 +26083,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "759a1ca8-b395-4ef6-8156-e4d94e87d19b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/d37deece-f3c6-4294-9d41-8141c1c78854")
@@ -29039,6 +29171,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74ea210b-5b94-468c-b9cb-c6b4aecf9c7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/71a8b437-eb1a-4670-8277-d98b09ab96c4")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -29399,6 +29543,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c7bcbe9-cae4-4ede-b781-c3a0733ac7b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/24c9ba11-33b7-4ba7-b53f-877e69f403dd")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -29749,6 +29905,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39adf7e2-0d1d-4a06-8208-da7312c3f0e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/75402a4e-b024-4357-9f23-9b788b54f081")
@@ -36831,6 +36999,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57e27dd2-2ac9-4fd8-8691-59e93b85acdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/4215a139-870d-468d-9184-0c87555b3a3b")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -43909,6 +44089,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9cdebc2-21bb-497b-bb6c-1f8cd7791af3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/e540bc79-c104-4cc4-97c5-cb9395bfd405")
@@ -51001,6 +51193,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C2047688"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "134df347-0652-4acf-a0e3-7ebc7a0b0543")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/739772e3-9ee9-48d1-8fde-2a94dca6da15")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -52627,6 +52831,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C43557"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80042d58-3aea-4a7d-a7d2-d9f40cb24102")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/076e9a3c-653e-461d-9fda-c0a078ff4a79")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -53630,6 +53846,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C391643"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07cdb819-de18-40de-bfa1-6176dde5b3ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/7482886e-78db-4a0e-a342-e20575f7ff89")
@@ -54853,6 +55081,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25793"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd21a949-0054-4884-803a-2a807ab72c87")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d499a6a9-0959-4597-bc33-546557bc58d5")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -55215,6 +55455,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcdf5204-f7ee-4a9e-912d-ab9d28b39ace")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/8042d960-3418-4aa0-8919-d3b152730cae")
@@ -60913,6 +61165,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00b86c0f-0775-488b-8fef-175575c8498b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/6ff0eca0-e899-433f-a554-ca1ab015c45e")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -63987,6 +64251,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad93a584-1744-4a59-b1cc-72be7911e569")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/64691d98-f6ac-44ff-ab96-f16431db896c")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -64325,6 +64601,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c0d1fb9-d2c2-44df-a61d-980053806ae9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/77d19124-cdbd-4525-970c-6ff4fd992673")
@@ -64677,6 +64965,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d54179ef-9f6e-429d-841f-b20f77a36cd7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/719eb7ca-3865-4c0d-91e3-88786e85362d")
@@ -71721,6 +72021,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C24864243"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63f97664-ed72-457f-b1a8-1ddc4fad8c9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/918e58ab-790f-4f31-a7d7-5ba68d2e6dac")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -72272,6 +72584,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "947bac2b-e1d2-4b5c-bbed-cb69749ae5f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/531c562f-3188-4080-9ce7-f4640a307634")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -72596,6 +72920,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C43557"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46fcef14-9e0d-4a25-829a-f1f01c96127f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/3ad47bca-8a8e-43d9-ae35-318560f25e66")
@@ -73639,6 +73975,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4479a020-b849-4d81-8292-5d269d9e499c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/76b37453-c52f-46bc-a722-d5e28f0c2afc")
@@ -80953,6 +81301,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c65edfc-1b26-479b-87d7-f5340c87dc00")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/2b40d91f-5605-4245-956b-7eb1bb7b2da8")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -84215,6 +84575,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a57ed40-45e8-4108-badd-6b071939ae76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/c024a88e-4a2d-4d53-8dda-0443d78bec6b")
@@ -118625,6 +118997,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d811b934-cb28-4392-ba53-e3cb7c93a0dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/aac0291f-b800-4e7d-819b-338253123fa0")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -120213,6 +120597,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C1973663"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c379a4ff-934e-49d4-b3f2-bf408235c701")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/00255d43-4c9e-46fc-8a9a-ba3630fbed6e")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -120855,6 +121251,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C26980"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5dc970d-5b98-4c2b-83ed-0012de786411")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3de63206-ffcb-4ba1-9c1e-884eba993b35")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -121205,6 +121613,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "519a0b5d-36b5-419c-aba8-c840ef331542")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/e7abb19d-20f8-43b4-8967-8ea94ebbb49b")
@@ -128251,6 +128671,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "205c81da-06a8-4a42-aa55-ef759a4f3e59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/46959a22-1aab-46d8-9a15-8277e7741410")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -131495,6 +131927,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04ef62a4-3f07-4777-9aee-3629e542e56c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/b702f5d7-b753-43af-b0d8-40c0b055f5f9")
@@ -138577,6 +139021,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7495f6a-ab75-4630-ba00-d8e97493a08b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3f58ae36-eef4-44ba-a64b-a902c9731c71")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -145645,6 +146101,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C85840"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b30f9346-eb78-4a1e-a1a0-e4fc0d587680")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/40f7968b-277d-4e02-8a2b-9b5a4c912c31")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -146006,6 +146474,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C221676"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11af4a85-c413-4c4e-894d-26154a874dc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/0257e787-805c-4873-a87f-818127ec8662")
@@ -154729,6 +155209,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5970133e-d61b-42be-991d-09ef0c2cddb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/9b5b1d95-ad5f-45aa-9594-a2ef9c0661fa")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -155079,6 +155571,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5000e71e-9830-4af4-a913-17b01fccfcd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/6b21e539-dce8-4ccf-ab25-695814a0029c")
@@ -162149,6 +162653,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b7a974e-be3e-4c20-bb74-dc21427477ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/45366b88-2c16-4753-91b3-d3eebe73e894")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -162592,6 +163108,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2766246"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4cfd2bb-e2ae-4bc3-82a5-b9062b40c925")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/934f28ec-5b03-4c18-8e54-1f1d37aab6f3")
@@ -201222,6 +201750,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68bc9101-b6eb-4a23-80f8-02ee74e2bf6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/262bf5e0-969d-4f42-9665-40d631d4d116")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -202347,6 +202887,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d6a31e2-0913-4ba6-94a3-9a92f89b760e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/00acd750-9d9b-47d9-9874-d0ec534d2c3d")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -202859,6 +203411,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25793"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ec6f312-a54f-4c68-8225-5b4d21284556")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/0a996825-2759-446d-a269-3620dea0f16e")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -203209,6 +203773,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d553e935-b99f-438a-ba60-f97673109031")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/f1955b95-f9f6-4c6d-a4b3-af0f56cf4c07")
@@ -210254,6 +210830,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C7496631"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86bc8469-08a7-4575-b1df-43d32c0c9a7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/4299500b-17fd-45be-8eba-2954eb3d1871")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -210851,6 +211439,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "199a14be-0b13-4476-9033-b6bc3ead87fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e306eaaa-2648-4d84-a584-245b49cbb86c")
@@ -218189,6 +218789,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e44527e-ccea-4d2e-bdd6-922c7c76528d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/0ea56364-960f-41c0-abd4-10c14d7096ea")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -225276,6 +225888,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dfe2a79-e5a0-4e67-9281-2009db52c5ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/9d53b2f9-3ac7-471c-8eee-8e2f2450f2d5")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -231006,6 +231630,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17272554-2cb7-4296-9601-d2f875dc2739")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e840dfbf-d4cb-4fec-918b-6f8fa1ab30cb")
@@ -238048,6 +238684,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2830802"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c6f9470-28ab-4c9d-9e42-639297df8db8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/773657ff-7490-4697-9669-e8ef2e5986a7")
@@ -247140,6 +247788,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc75d32a-486f-4112-81a8-59cf2ee98e1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/0c7cd26b-7e7c-4245-832b-df52d858d265")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -254336,6 +254996,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69f237a9-940c-4be0-a2e2-7e93c9d8b0b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/c313aa0e-21b4-4bad-a0f2-243209e4b863")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -254676,6 +255348,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4058b9a-279c-49f9-9645-bf951bab9b5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/695dc827-c77d-44b2-803f-b7d1fcf86eb2")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -255014,6 +255698,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38ac5512-6672-43d2-b514-46889be119b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/401cac6b-1ba4-44c5-b01d-a14548cb5990")
@@ -255366,6 +256062,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09b92f97-2196-43bb-a428-5e4f52cd4f1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/4c97e110-bd6e-441b-b71b-46e1a7988aac")
@@ -262455,6 +263163,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f24738d-28b9-4134-9043-dae425128910")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/c20d3240-fcef-4b23-b81c-f8c783f82380")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -268187,6 +268907,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18b1974f-b7df-4f4d-aa03-9ed758853f84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/010e973e-cf00-47a3-9364-de1ca85a4bf1")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -268889,6 +269621,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "274a8a18-0925-4e4d-9d5a-8b5fc0497c52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/8feec41d-5848-4863-ab2e-215e441b89ed")
@@ -269595,6 +270339,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b2ae050-418b-4100-b3ca-30f1dcda2859")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/d162fa13-db18-4222-bb65-0fd9a0b21bd9")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -270297,6 +271053,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a6f4202-0c6d-4ba4-9d70-57b9682863d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/ecc9b8d0-89bb-494b-81ea-e95e6dde9c15")
@@ -277719,6 +278487,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "985f8407-a3cf-408c-91f6-021e234f8102")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/251d16e3-e127-479e-99fc-be8dace4be6f")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -278069,6 +278849,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b5ef398-844c-49d0-8d57-920ebb876d55")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1e43422c-6ca3-4155-b667-0998352a8e9b")
@@ -285723,6 +286515,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C81353"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b924165-2149-4f6c-b520-3a947a7d458c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/c1e5138f-9f66-4437-92b7-99f40c4366a8")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -288759,6 +289563,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C105896"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c358192-33b8-493f-9816-0376e5ff1e6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/c55ace44-46c3-4076-a825-4593d10fef6a")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -290200,6 +291016,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C2858031"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "209b9cdf-aedb-4e80-8479-43e5ded46277")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/4b193d58-e65d-4211-b402-d919526124f7")
@@ -297282,6 +298110,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58620bc4-ac8c-46b5-aa09-3d31e43e63c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e3ec6046-a664-41ae-b144-db8de83f684e")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -304362,6 +305202,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "168263db-30df-45e3-92a0-badb16bc989b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/183dd45a-2691-4737-9f98-e1303f0796d7")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -310092,6 +310944,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b51277ea-9af8-4bd7-a079-0739b11ecd85")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/365eef50-be61-47b6-91c4-9d201a59dd09")
@@ -317172,6 +318036,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28aced14-4c75-46c9-b3c4-b962af1754ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/00d5ec90-9c63-42a9-a615-a58586c02a00")
@@ -324554,6 +325430,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C221676"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66b549b0-43eb-4e61-b8d2-c44c36c31c76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/f7e7671b-c74b-4426-8c15-86b0994974af")
@@ -333449,6 +334337,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d72b11c-3b8d-44c7-baac-152031be0098")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/640ef29a-44b9-46cf-9435-ad1f2eef2a75")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -334407,6 +335307,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a0d3644-75ca-40b1-bfd0-480d7cad9940")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/2f941f88-b31d-48e4-8874-a95a824511e4")
@@ -341477,6 +342389,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df35295e-ad7f-4f5d-9b93-5288cca66a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/b06f9ad0-35b4-4662-91db-7803215e97cb")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -342057,6 +342981,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C309670"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdbf3d92-afb7-4395-8b31-f26ae3a1f1ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/5803f657-dffb-428c-b7b4-69691ad27403")
@@ -342820,6 +343756,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1bcb8c7-a374-42dc-a060-5f4e89a5163f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/7f563875-9320-4133-8937-7e44c8603338")
@@ -349890,6 +350838,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b0db3633-cb57-4d6f-93f3-a1f5c3ef89df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/9d32c9e5-c115-41ab-bef6-e2c88b0cd19f")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -350542,6 +351502,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C2680357"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43d6cce2-a0fb-4cd5-be2b-bfb3d4684ed6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/2758d550-92a4-4efd-b2a6-46ee18e7e5c8")
@@ -351727,6 +352699,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C43557"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38575b25-e618-42ab-b361-c3c20e6f4c9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/07199de0-231d-4dac-a7f4-e288734e02db")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -352744,6 +353728,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4859e0fa-b3df-4071-b9da-a7161623789a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/592b6eb6-2789-4a1d-bc1f-d343d6dfe0d7")
@@ -355970,6 +356966,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C221676"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3265e0c4-3bf6-47fb-aed7-970e7fcb1e5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/1ee074a4-86e5-4a10-a41a-6dda69fcd431")
@@ -364653,6 +365661,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C221676"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7b20f50-c894-4314-a77b-4729fadccd86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f0906949-92b6-47e0-9af3-ce05876c277e")
@@ -373376,6 +374396,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C307454"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f0203c1-152b-4b4f-9315-8f74347df72e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/abbd222b-0e1a-4885-917f-a6b4792e18e5")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -380432,6 +381464,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "251f7487-dde5-42e7-a4bd-d7246d511e78")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/0d9dfefd-5381-461d-8b45-a9341354a08d")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -383671,6 +384715,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C2071422"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa57480c-8d8f-4db5-9090-a8e58e797562")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/cdf109f3-dee0-45aa-9ec4-08396de62320")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -386279,6 +387335,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd6e29c6-9397-43f2-b49e-eb0efc4de69a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/aabce1a2-26f1-4041-b13f-3e6067fb01ee")
@@ -393349,6 +394417,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ccd9280e-7815-48f9-afcb-9954a3b4aa61")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/775b389a-67bc-48f0-92da-01bc6b1d50f8")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -393661,6 +394741,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C24864243"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d935cd43-f931-43c0-ad14-25e5ecad5999")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/0cd16a69-e812-4abd-b04a-5bf3e0f91317")
@@ -394214,6 +395306,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d7ac05e-02f3-4db8-bed4-deb19a359367")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/80268984-2805-44af-978d-fb10547501bf")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -394567,6 +395671,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7cf4653-3760-4286-ab6f-bce63f019c85")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/b42f16e1-e7b3-43fd-b2ed-d04a2e5b3d6e")
@@ -394926,6 +396042,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bbea9cd-1200-4419-a0f2-63088eab078d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/c9b7c029-6137-40b8-82ae-183d8b32166f")
@@ -400624,6 +401752,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66ec758a-f68f-43ed-b32b-bb92745c3d92")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/7433ce1f-e936-4762-87b4-a1b86cf71f0a")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -404261,6 +405401,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32be2d33-7dc5-4f95-a9cc-202376a73aad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/109ddb37-b553-45d6-91d0-c2f37d2d5916")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -404575,6 +405727,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d41f8f8f-5220-4f66-aaa5-875c8045b819")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/9ef9c171-d8f8-4f76-a89f-a0a12e600e78")
@@ -408503,6 +409667,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "34370c02-fe7d-4557-81c9-6ce64a646903")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/d806380e-4371-4f99-ac70-865b7d63b59a")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -408858,6 +410034,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "736e63e6-9c45-4322-8461-c665824511de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/31ac65df-46f2-4100-b152-162b05553fa2")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -409170,6 +410358,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2155924"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4866d1e0-2be2-46a9-850d-d4928027e150")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/000bffa7-d8ee-46d5-84c6-95171710d801")
@@ -409817,6 +411017,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4acf3a90-dadc-4b90-93d9-7fce43473733")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/a81aea4d-9213-4253-b8af-897a08df927e")
@@ -416887,6 +418099,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1290b6c-a8c3-4461-b18a-f98c820a7167")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/d25e1b38-42b8-41f7-bc57-fdb6b0c0ed43")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -417237,6 +418461,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C253507"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2595a230-683f-4ad1-b333-ad90e3e9825e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/70260040-9a99-41ae-8b84-54f1ff4631eb")
@@ -417985,6 +419221,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afab0a8f-68d7-44d6-aeec-09fd64b02511")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/c4c0d4a5-ae18-49ba-a3d2-4c6e327abff3")
@@ -425043,6 +426291,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a80eb82e-4502-4e98-8217-fe300d0b32eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/4ce025d0-e4ed-40e2-accd-7660765242ed")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -428312,6 +429572,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C696814"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb2a53d9-90ca-4b8c-9467-c01653784b56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/0abcf138-2359-4435-863c-bd6d51cc1d28")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -431016,6 +432288,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C43557"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba7a0321-6599-40d2-8803-fd9795675df8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/3448f8c7-532f-411a-bfe8-8c8c9bc76c8b")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -432559,6 +433843,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d6c699d-20ef-4109-b99d-088d2fa67a89")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/4d47c147-2c62-43bf-ab00-44c68d96f96f")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -432909,6 +434205,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4637bcd7-e04f-4d46-8d86-7e70b8de5999")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/4794705d-1a05-4573-9b26-f81dfb41cb72")
@@ -433263,6 +434571,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8255f53-a9bd-428d-bc44-d982f2a1a5fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/be8059ab-001f-47ee-a8a0-5d47e24566f2")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -433613,6 +434933,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1ec4805-c379-4fb7-84ac-875dce311794")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/70ad52b9-414f-49b7-ba45-8e0392a122e6")
@@ -440927,6 +442259,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f955b0cb-6c3e-4844-bf00-2c8ec8c5900a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/e413c113-5d06-427e-8ccd-8b6a206b0da3")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -444196,6 +445540,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9856b93-f777-4bbb-84f7-011cf286b9fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/2509f21b-b6ac-47cb-900e-b3f60bb58e43")
@@ -449928,6 +451284,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a54cbbfc-0835-4f5d-8f7e-e82f3da5b71a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/577d5545-019f-4b22-87e5-ad55ae1ac088")
@@ -457240,6 +458608,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5296b39-a1e5-42ac-bbd7-f364dd291d41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/8ba6bcdc-f9d4-4e5c-ad7a-01564db488e5")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -457963,6 +459343,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2680357"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f37ffba2-a439-4dc9-b137-bde3af0589d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/0aec9b4e-4f06-41f1-bd0b-19b32adb45c0")
@@ -459162,6 +460554,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "027cc30e-5b88-4c10-affd-cdc9e5f2ea1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e9a50c97-4e81-464d-a957-52e5be0fb4ba")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -459849,6 +461253,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C87910"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64f40b5b-b1d4-4698-af24-ab52471d01d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/4caa322c-8d89-4f45-9b2c-238cd8416a07")
@@ -463567,6 +464983,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C21189"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c22fc1e-832d-466e-b83b-ae0e5b10c06e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/11d43f3f-0e08-451a-999b-a99d4452797b")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -463939,6 +465367,18 @@
 				(justify right top)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b54e3d5-1ad4-462e-96cf-058672fd9196")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/d365785d-176a-4a18-8bbf-47bb7ed1ed89")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -464301,6 +465741,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dc15721-eea8-4726-ac9e-bcb2634ddaa7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/9622d4d2-bd9b-4fcb-ba6a-350b4052250b")
@@ -470023,6 +471475,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0763d877-2ab5-4eea-b324-b06556c8e396")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/72417e4e-5a26-4284-b4d9-56cafea134be")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -470373,6 +471837,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5582a184-9ce5-467d-893f-5a6ae3210313")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/385c757b-c1c9-4415-a571-4af572c072d8")
@@ -477455,6 +478931,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fe1edd3-27a9-405f-a9c3-c5a473b4d7b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/c07c836e-01fa-4a5b-b547-cdb2d1b36a07")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -484497,6 +485985,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38b42133-9ef5-4ab4-a275-b0fef8005922")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/dd864c26-63aa-42f4-a93d-537401148a43")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -486080,6 +487580,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25793"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8e7a0af-c934-4286-9455-ab65e6699304")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/730181d4-950a-4ae2-a635-ae0653441f4b")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -486392,6 +487904,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C146367"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90b302ce-b3fd-4bc1-90ca-e02228b08c54")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/32c7b5c4-2fc1-43e1-96e1-fa0902233607")
@@ -488440,6 +489964,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C43557"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbbfe790-38dd-4d3f-9b48-64c9e5d2c98b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/62dcc867-7caa-4694-aaaa-81827a63b3d2")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -489699,6 +491235,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C401667"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8419933e-0b48-42e5-afdb-f1b7bfdcbbf9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/a2c152d6-2272-440a-9e70-ff169bd9aec8")
@@ -492927,6 +494475,18 @@
 					(thickness 0.15)
 				)
 				(justify right top)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c296b9ba-4bc0-44f2-aed9-2db6e8d16f3d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/fa3489a9-93d7-4d47-9c97-36f5362bff14")
@@ -496365,6 +497925,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cef7abdb-42d3-4578-8ba8-f229f7843d67")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/424c3c59-addd-4311-b193-c7b861282318")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -497067,6 +498639,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7349c5d5-1a67-4018-8945-f7b7a0c1ff86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/82eb945c-6085-4cec-b3eb-6df92bf78a70")
@@ -504137,6 +505721,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25885"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2638cbdf-d5f4-4e01-a498-44a3eb019c89")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d0987e49-96fe-4287-b92b-e6efaf2338fc")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -504451,6 +506047,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cb56588-4b71-4ef0-86af-6271b3243a24")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/a20323b4-9fd6-4295-84db-219f0bb1c065")
@@ -512425,6 +514033,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b4c97b1-1ef3-4942-9e83-fd9f56b312ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/375a524b-6ff2-4abd-8277-f50f933cb16b")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -513127,6 +514747,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfb3828b-a858-467c-a4e7-80186a659e0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/74837880-24d5-414c-ad5c-20db04560960")
@@ -520197,6 +521829,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5f1586d-aacf-4489-acef-3732aac1c1e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/03ea1c4d-427e-45cc-942c-0a574b930c7a")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -520547,6 +522191,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e7be3b5-2c62-4778-818f-b6efc6f6ab1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/ead72246-b4f2-4f55-97fe-d43e5302eefc")
@@ -527777,6 +529433,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b09f0b1e-2e96-4f05-9cb3-41f672584bd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e7956aff-d00f-42df-8189-b5162f6723fa")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -531029,6 +532697,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f165ff32-fd5b-46de-8989-c2c69772db77")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/e5e96054-a556-48d7-b31a-6fd83686b8a0")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -531341,6 +533021,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C391643"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3c816d7-1d1d-4bb1-91dd-b0c37b61a4c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/45df99ef-ef5f-43b4-874a-c2d856e90d66")
@@ -532186,6 +533878,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e255631-c9d8-462c-93f4-a393266a3e8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/051778cf-cc88-4db6-8071-aa07834903e5")
@@ -535772,6 +537476,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2168bc16-91ac-4038-8c1c-b434445bc14f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/20fc27cf-f13d-4858-8833-c0c791c9cc17")
@@ -543390,6 +545106,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c51a0c5-45cf-42fd-808b-c1376ef71781")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/b1a53d19-8f54-4a31-88c5-740793aa7402")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -550470,6 +552198,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c680753c-93ee-459b-ba41-3610fd243dc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/66a140d0-5e8d-46dd-8822-b7eb4f184d77")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -551078,6 +552818,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6750e33-43ed-42e1-9821-25b5dbf11b8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f142e902-3de6-4695-8a62-d5a3f28f0ebc")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -551450,6 +553202,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d6fbd9c-27aa-4cf3-8956-79a45f6b5d7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/521304bb-b5f4-4b16-b10a-eeb70eae9291")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -551805,6 +553569,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C696814"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39fffe67-d846-4f16-ae48-26e6c1e0653e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/d509770b-5803-41f6-8ca8-f5fd63a6d2e9")
@@ -554525,6 +556301,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c81bbc68-4ae2-4326-8466-37c229c050f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/af7b366b-062a-4b36-a955-6da0c307245d")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -554837,6 +556625,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C391643"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15de3232-90c3-4c3b-82fc-736e7730b0cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/89d2a978-246d-4384-8000-6b332def4e87")
@@ -555682,6 +557482,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C17617036"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75a80858-121a-4f34-9129-4533d7eb58bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/b8423c8e-b175-4846-919a-aede09db3b9d")
@@ -557515,6 +559327,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5264dd27-f8be-47cf-ab43-67168ed25c2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/6322cd56-81f3-45c8-bf30-7a049aa4e968")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -557855,6 +559679,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c918b2f1-459f-43fc-8d5f-d013b850bfad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/92772fa7-753c-479b-8a40-5ce48b9b439a")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -558193,6 +560029,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b67a5845-82e4-429b-914b-33935821a78d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/70c5d8f1-0fa1-43d7-92c8-503f44e105df")
@@ -558545,6 +560393,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "206fc706-52ca-47d4-a33d-9b7d44596d49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/166da27b-d264-4dc0-b502-1c1ca9e7a645")
@@ -564279,6 +566139,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07c761cc-8b00-41b3-b654-0ee05a1c3423")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/6953e6b3-157c-429c-b901-9544472968a8")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -564596,6 +566468,19 @@
 					(thickness 0.15)
 				)
 				(justify left top)
+			)
+		)
+		(property "LCSC" "C87910"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "061f85e9-0daf-4471-923c-2bac86d57437")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/02546f65-bfec-4fb8-a08b-195343166be0")
@@ -565250,6 +567135,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C2858031"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef7398f2-e17d-4312-94aa-724eb08ba0ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/95dd3910-9d46-4ea6-899d-0a224b9fb32d")
@@ -572332,6 +574229,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ff920b1-2b03-466b-a224-10798208a05b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/650c950b-4c5b-4ce0-8783-48734bc2e467")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -572926,6 +574835,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5afcdf03-59b0-477e-a914-b2575e3e2359")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/a2e447ad-1061-4f4d-9312-2a901c87d123")
@@ -573541,6 +575462,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be8b00e7-4158-4ade-bfe6-4e08ed7608e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/c366520f-f5ad-4e1e-bf88-8df2fd9804ef")
@@ -579237,6 +581170,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2680357"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ecab8c16-89c0-4741-b816-2cb24a2aef9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/4028fb11-aa4b-4b5f-bd67-a8882ff3b24b")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -580579,6 +582524,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2762594"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55b0cf9a-4db4-4144-9d5c-1bce0fd89daf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b9129436-737a-465e-8897-64d3b86215d9")
@@ -586301,6 +588258,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3811770a-1b86-4ad1-ade4-4458c2c3d702")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/80c1d12e-7800-49ee-8e96-438db3897f5c")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -586653,6 +588622,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76c1429f-e31a-4a50-a744-6d1115c6f0f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/2d9330ed-d9bd-4f06-a59c-9ba7327c9eeb")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -586977,6 +588958,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C309670"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e672975-cfb6-439c-b747-f36ad158b111")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/d280cf2f-e71e-46b3-8f40-d19e239b77ab")
@@ -587732,6 +589725,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C26986"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb2e8e88-b3c6-40fa-ba38-46c257432543")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/6d17c63b-7c31-4579-8d4f-c0d5690ad185")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -588044,6 +590049,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C221676"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "621dbde0-1772-422c-a8fc-8297a59be279")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/272ea635-3567-4138-b6eb-040db2776053")
@@ -596761,6 +598778,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68c69981-a94d-4e3a-9a69-3ae57289e672")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3b2d36b1-908f-4085-9fb6-431dbb37cb82")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -597104,6 +599133,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9ec9639-07ca-40e4-a369-4bdfaf165e65")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/9ed25355-a925-4c71-a7c1-ceabe05db6ff")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -597418,6 +599459,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C702364"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9c2350d-8256-44c9-85d8-2b1fadd8b27c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/45cf804e-cf89-46cb-9770-5c0a97549622")
@@ -598249,6 +600302,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1a5220d-71d1-44fc-b29e-25076ffd81fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/845458e4-3b95-4feb-bdc7-dd6a927c9f30")
@@ -601323,6 +603388,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb59e993-eb46-4a2d-ba85-7d18c64efdaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/b37f42ba-3f36-43c7-9481-4dea2abecb1f")
@@ -608405,6 +610482,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24be9c6c-5220-4749-9891-8c3e20fadfe4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/b1ac3c17-8d59-401f-9a80-d0505e7c1a86")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -608755,6 +610844,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39d4a947-3de2-4397-aabe-fb461a4390a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/e7e2a362-1cd3-4f98-8692-d61af8a20f02")
@@ -615797,6 +617898,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2961651"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "639f804b-c92b-4306-9372-c2a3281ca781")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/52d77019-cf3d-4fe1-92cd-4155cef1117d")
@@ -628309,6 +630422,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "858018a9-8f8c-4821-8f37-e6aaaff0f376")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/bda6fb17-45e6-4e75-92a9-5256212ca41a")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -635383,6 +637508,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25790"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6eec860f-26e4-4373-bbde-9c9b2df5fcaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/353833cf-d53c-402e-9e7f-0a7951c48292")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -635723,6 +637860,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8f87e07-bb56-49d3-9de6-4285637ded5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/6d48400b-0f63-498d-8e28-603ebcfe4c0d")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -636061,6 +638210,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0754097-08e8-4ee6-9438-2c450a35db9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/8e52b03d-e0f2-4194-a962-54de3451c21a")
@@ -636515,6 +638676,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C3640808"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "203efc99-515f-4ca1-9cd8-d69de2e1ea73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/eb878995-47cd-4e07-8c8f-dced297f9ad5")
@@ -643647,6 +645820,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0258fc4e-7989-45f2-85b8-7e8d2be359d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/1440f796-aa16-4754-93e2-3aca98240a5d")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -646885,6 +649070,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "881756b3-d005-417c-ab92-520c1a7c033c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/ff57bb9b-a6c0-47f9-9385-512f95c38164")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -647608,6 +649805,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2830802"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a96ea8ad-8d58-4f42-ab4e-310d1d175c60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e88fdbf5-b061-4329-b1ad-5bff86dd39a8")
@@ -656707,6 +658916,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307441"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b220147-f322-4244-a6e0-4bf800656578")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/063049e5-d0bc-451d-960e-b8b4aea3a04a")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -664007,6 +666228,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C7436819"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b27a90e9-448f-4264-8c2b-adc7fd6a8d19")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b602e002-857a-4f83-ba86-e173ac334c05")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -666461,6 +668694,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "238bffdc-a1d8-42ac-844d-73bb11cc0766")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/4c09260c-d98c-4ed8-a5dd-c460c895aa1f")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -667197,6 +669442,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C2071422"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b9095fc-77da-4795-8ac7-9bbd8a72e99b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e45609d6-74b8-441f-9a63-20c3a7716308")
@@ -668905,6 +671162,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom)
+			)
+		)
+		(property "LCSC" "C5378503"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74ed4cdc-d9c2-4fd9-aa56-f42377695c90")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d233a461-4cd3-4ed8-ae0d-02ae6ec7d5a0")
@@ -670622,6 +672891,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C43557"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cb20602-8201-433f-bfdb-9401739b60d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/09e4922a-725b-46d2-89ac-f5489225b6e5")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -671653,6 +673934,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56d2cc22-15d7-4199-882e-04e92014674f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/c24e838f-dd58-4aaf-800e-ecef535b8018")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -671991,6 +674284,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C4125"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12466022-7a65-45eb-91be-7255ccc55225")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/d2e521c0-828b-4ce8-aba6-6cf5e193ffe5")
@@ -672334,6 +674639,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "574609fa-a721-47ad-83d0-f64c016cd06f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/c578d0e8-8690-4567-a302-418776f17676")
@@ -673352,6 +675669,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C43557"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de1ceb2d-8a36-4a8b-a6a4-13af85b665ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/e510a8c5-ef22-4979-8b89-d85f92ee8845")
@@ -674919,6 +677248,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99e07532-bb68-4af3-81a8-23a4f2fa6acc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/4e6796b1-0838-4ce5-accf-f8c2aad5b3ba")
@@ -682001,6 +684342,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb3147eb-7d26-449e-ba32-529b82796f83")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1339c8bf-2d43-4076-9025-a30700bdcd23")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -689069,6 +691422,18 @@
 				(justify right bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81565d02-ff2e-473d-8025-64d066937098")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/cc7bc516-29b9-46bf-b075-2e4e2a3bda36")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -689407,6 +691772,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25793"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3d57ea0-b1e3-4e97-aa39-078dcefdb342")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/180bf1ba-706c-4a3c-8633-45f62d00f758")
@@ -689761,6 +692138,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af990f74-4cdb-4cbe-bf07-7453f9c3c034")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/a49f6ab3-2247-4ccd-ad18-607f7096b911")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -690113,7 +692502,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "LCSC" "C1525"
+		(property "LCSC" "C307331"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -697204,6 +699593,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f27bd827-03f9-4a84-a23f-b86da6e0519b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/00232340-f26d-45fd-a8fe-861f0c244f8a")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -704291,6 +706692,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C2762594"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4fd75b2-f3b5-45df-904c-5564c34bce83")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e0841f0d-edf1-43a7-b618-cf6ff0c87363")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -710021,6 +712434,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d244731-8399-42a6-b34a-3fc890b644a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/bdb468fb-7a66-4221-b503-1061715b22c9")
@@ -725908,6 +728333,18 @@
 				(justify right top)
 			)
 		)
+		(property "LCSC" "C3662807"
+			(at 0 -0.045 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fd87fc6-c802-4905-a706-e7ff1e03f41b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/17e38aca-9747-466a-abc6-4464350381df")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -727099,6 +729536,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25765"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76e06804-78f1-4987-bc94-73a75961d77e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e0b08571-f5d2-48dc-aa61-4225a54ea0f8")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -727449,6 +729898,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae272073-f08d-4b21-90f4-51b60dfa5cad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/745ed0bd-ab17-410b-a300-1c548a1306a4")
@@ -734495,6 +736956,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ad07e0f-d284-4b7f-8af2-f026265e2fd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/43584411-4acf-48fd-996f-93a3870b308d")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -737567,6 +740040,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a681f0a-fc62-4f75-9404-a81d9e7dd005")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/9699e1d6-3d1a-4cf8-bbbb-b8313eafc350")
@@ -744647,6 +747132,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae1de234-5c3d-49fc-b603-16f5a3290348")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/8e045cce-c85f-41fc-9a88-82693ff5b1ec")
@@ -752572,6 +755069,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8bf3bb8-5d26-4ffa-90c8-e2489c4a52df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/5fe54aea-950f-41af-8164-0e02fad14e7a")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -752910,6 +755419,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a55bb69-39ba-48f6-9231-33eca2286d08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/59da45ac-c6d6-492c-9a5b-0f5cf5ac73e4")
@@ -753262,6 +755783,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "966703ff-8c7d-4ed1-a7fa-1fca172212af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/c9b5230a-a9ab-4a7b-8015-1cfe041679a6")
@@ -760704,6 +763237,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd829ce7-285e-43de-915b-f2674934cfd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/d9ca77ea-c602-43da-a945-a0da59d42d90")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -761066,6 +763611,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9791503d-fb15-497b-bdd3-5f8e6446910f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d7ca1588-6b33-4394-b45f-cae9d1d07be5")
@@ -766776,6 +769333,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfd38b26-a052-4049-9fd5-7e373fcb64e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/05f20717-f3f6-4959-984e-421e2f8a58c1")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -770028,6 +772597,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1f38160-f930-439e-b08a-2cc57c662335")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/8f834824-36e5-4a70-8f38-e8d9c4f3ebed")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -770371,6 +772952,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43b9fb21-e323-4aa5-a1f5-9a12d22e4daf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/1b0e8808-a216-4f79-8ff2-8901e07f026d")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -770709,6 +773302,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca03d91a-0abb-498c-88bf-8f3d21f28412")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/35074224-5d10-4152-a4a5-18747adccccc")
@@ -771063,6 +773668,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b22134c-179a-4780-8cbb-abf45605d249")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/527c82d9-4a02-4227-a505-ed081dc20cca")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -771413,6 +774030,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abddbf07-1626-4e38-b21c-1ef619f05562")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/9f8e2ed3-d93d-4de1-a41f-1f5b06d209da")
@@ -778495,6 +781124,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cd09b8d-8157-4046-b21a-70f5c0debcfd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/74f28a66-8bb9-4980-b588-e516827c9919")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -784201,6 +786842,18 @@
 				(justify left bottom)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f0b2459-0871-488a-ae3c-6a7638982a72")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/3e2de38d-017f-43be-ab8a-f266175a4dd5")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -784958,6 +787611,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8580340d-76d5-4d1f-914d-26ad16e85895")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1abdcbd4-a17b-4ed4-8ded-1ebd5c03ef21")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -785608,6 +788273,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "424263b0-7788-4bff-a7dd-3a8d819b3b9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/df68190c-315d-45b8-81d3-4e77dd43c104")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -785924,6 +788601,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2680357"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b52c1126-42eb-4715-a713-c4e198259c20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/5abeffdf-ec7a-4595-98ec-eef2a5d6fbd3")
@@ -787129,6 +789818,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78f35ff2-b391-445b-8837-a36e3f2cf426")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/02e5a32c-9eca-4714-b04b-399c05738b14")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -787489,6 +790190,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15ca406c-1bb1-423c-bee1-abd85f8bd9aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/255f6162-72cc-42dc-a7f1-3183f3c64dc4")
@@ -794552,6 +797265,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cae156b9-5e1c-4f4a-9814-4797d63a2087")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/60821ca5-987a-4387-a125-151213e20615")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -797823,6 +800548,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa08a06d-e0db-449f-9c20-b4b04b8565d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/c9976113-155d-449e-93f9-d08f9306877a")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -798167,6 +800904,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25764"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87a3adc8-3e34-4102-a965-dbfbd6c1034b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/59c0197d-dce3-45ae-8c6e-4050e38b6769")
@@ -798526,6 +801275,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5e2104c-560d-4222-92d0-61baae9c5017")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/82542bf8-9bfc-4ee1-8a42-d26da22b4e0c")
@@ -805589,6 +808350,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C5375606"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "598da5f8-718a-4182-8e9d-f2eb8dc716b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/0c6494ba-ee9d-486a-b363-667ae9bf73a0")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -810388,6 +813161,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37ae8c22-1346-4ede-9714-c5bf726289f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/0909054b-2fc7-4667-83de-7e05bcf95e95")
@@ -817464,6 +820249,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bfc05e6-4143-414c-8a72-2ef541ba944c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/ca2a37d0-a4b2-4168-953a-7ffd5495be48")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -817821,6 +820618,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8f2582e-9c93-4d9b-b5c7-1838b350aa20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/37a7a173-a60d-4748-8fc8-e8438da771ec")
@@ -824910,6 +827719,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ada3ecf1-691c-4c77-8665-06234e1dee73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/f7492600-0f9a-41df-bbf6-a33ec79c8a71")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -825269,6 +828090,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2bab8bb-ba40-497c-8b1a-38c94163b787")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/8842f4a9-216a-4eb5-829b-1c92948cce14")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -825626,6 +828459,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dbdaa3a-dd38-4993-9a3c-1c05d7d45e25")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/fecd9107-382f-455f-a9bc-9490833fdbbd")
@@ -832674,6 +835519,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C892821"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74a1faa5-a2a8-40b3-95a8-32aacc7dea9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/3c6afe48-7910-44f4-b2a3-1ce214935f9e")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -835110,6 +837967,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C84706"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a62b665-34b1-4e22-96cd-ff580a6eb0af")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1910ff79-e9bc-4329-b10b-04caa193b9ad")
@@ -842186,6 +845055,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad9da034-32b1-4ecd-a2ca-fa30658cce1c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/0c5ef03a-dd30-4903-86fc-056e35127b9e")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -843631,6 +846512,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96b102e0-b2fd-4c3b-bd8d-84dbd394d1df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/c62ed62c-f824-4e93-8c2f-f9adf8808ef0")
@@ -851467,6 +854360,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e314c57-a28c-49f4-92f3-b096a64b6051")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/9e6b2821-9815-4d47-9e0a-02c07aa68ff5")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -858554,6 +861459,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa35777f-bac0-40a3-a0f1-5d68261b006e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/a3b9eff4-392f-4bc7-87e4-e23790774745")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -858911,6 +861828,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d50b276-50be-4b61-9880-688b266371ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e8280c27-0db2-4930-b19a-6ccb34e65dd6")
@@ -859467,6 +862396,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b03ec3ba-794e-40c0-80f8-7f5479afb519")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/bdc75dfc-0f5d-46f9-8525-6e2f5fc7a19c")
@@ -866543,6 +869484,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C409935"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "226aba2d-f545-499c-a1dd-63e670856d2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/9cb17dce-c9b6-4475-b5fd-df1eb5b0e69e")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -866900,6 +869853,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dae7b72a-572c-4e62-98f9-2050f6694d4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/81eb64c0-f009-4ea9-884d-54a12bb7ccba")
@@ -873987,6 +876952,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C84706"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac0572d4-1c03-4d48-af52-8edba2d1e377")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/c4b6a4a7-9147-40ed-8abd-44ca55339430")
@@ -881768,6 +884745,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2457b506-924a-4e2c-bd78-8d6d39521cb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/c9a83771-198f-42b9-b6b1-08a49bdba273")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -882128,6 +885117,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8faedd04-dca2-4578-9a66-130e02217929")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/7bba309a-d093-4bdc-addc-6010b5b2d1e0")
@@ -889217,6 +892218,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C597086"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec54447c-40cb-472a-9bf3-4ede11ceafbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c02b5883-ce9f-434b-a7ad-5c5e18a595c8/d0658ec0-e4ca-4ba9-b20b-0e3cde1c82fc")
 		(sheetname "/Ethernet/")
 		(sheetfile "ethernet.kicad_sch")
@@ -894951,6 +897964,19 @@
 				(justify right top mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c6f9aeed-d637-4f05-8e43-2a3ef2718b62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d5d497a4-c768-4918-be9a-7a3b3fdf0aed")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -895295,6 +898321,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "988d55bd-fcc0-417d-adaf-d96347522bcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/238d3268-7a33-4c3c-9ccd-1ad2fcbeec22")
@@ -895656,6 +898694,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a081da5-d531-43e5-8268-5991e9dbb96d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/dc8ed47e-eb8f-47f4-83e4-6322eb3b8f4d")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -896013,6 +899063,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c62c020-0c03-44c4-a70c-e40371ed2e1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/7e773b90-e0d2-4595-a610-fafa6da2ff3b")
@@ -901741,6 +904803,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03d07be3-8ee3-4ee3-aba1-6c012b5e3689")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/cb29a3c7-f002-49af-8fd1-2c5a0b971557")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -902085,6 +905159,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39148b55-b014-430d-8b5d-40becbc350d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/0a26a2d5-eb4a-4be6-9d45-46e6804b1aba")
@@ -902444,6 +905530,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e00f698-b6d3-4405-9c5d-7f725c267df1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/b990af2e-3722-4132-bba2-c578a3d5f667")
@@ -903162,6 +906260,18 @@
 					(thickness 0.15)
 				)
 				(justify right top mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61ccc2f5-e1bd-4255-89cf-b4b645150bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f6859098-9d63-42f1-93bb-697db6f6f14c")
@@ -910924,6 +914034,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab5a7aea-098f-415b-8a54-01babbd62456")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/88d38b36-00c9-48c2-82dd-06c79a23b41a")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -914182,6 +917304,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54e56afa-fb59-43af-9c76-171e752e7561")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/afdb805e-314e-483f-b60e-ffce5c150d15")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -914528,6 +917662,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "811e8262-e008-4d87-b4ce-4731f2121201")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/eb7a81ad-d76d-4e6a-afad-a3f40bfe11d9")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -914846,6 +917992,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C3226205"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b82e015-4180-45cb-8829-1933a6dd93c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/c23bd33d-4a76-411e-b41f-d5068d66ca64")
@@ -918377,6 +921535,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d531d6d2-0054-4470-8d5a-61c491a1b0e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/2ca1002a-cf3e-4bc6-af58-d49ea720d047")
@@ -925464,6 +928634,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d2150cd-f686-40b6-bdfa-a0938c49d5f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/6391e4c6-b228-49cf-835b-50f5af37603a")
@@ -932689,6 +935871,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7022d42f-4691-4bda-940d-c5dd5d350aaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/8ae3a387-d86a-4356-82e0-806d3508df2a")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -933575,6 +936769,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "840f9a56-47b0-4b11-b7a6-4f2ff34107a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/7f1fcd66-5da7-4543-9ba5-3b3b17bd0e6c")
@@ -940636,6 +943842,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7a0da45-519f-4296-a0df-d31c91e972f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/18b6c6b9-855b-4ef0-a323-a55b9d24377b")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -941739,6 +944957,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b03268d8-282a-48ba-bef3-c7b5cc4c81d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/31e4280b-2afa-46cf-ab30-8239e9783d08")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -942083,6 +945313,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24d800ed-b31a-4199-8232-a1c9eb5971e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/0857d844-f709-4428-875b-32bba4c3f1bd")
@@ -942442,6 +945684,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94e9266b-6e79-46bf-901a-fcc344950310")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/a58caa90-5942-44d7-8bb3-b59f8b4b8409")
@@ -949531,6 +952785,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bbd24b3-d62b-4d76-9cfb-bd28151ce3da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/38f4fe2a-56ff-419d-9157-2a3ff912931a")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -950392,6 +953658,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "801f7a49-97e1-459c-b3fb-0c4370192a0b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/fd1a71f4-4522-48c6-8127-ebc953824806")
@@ -953652,6 +956930,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c661238c-f31d-4ec1-bcd7-fcd9b418338b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/e75edd0f-bcd1-4512-9bba-61130344a657")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -953968,6 +957258,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C2862322"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33f48e05-0ace-4574-b409-21d5a844deaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/79f18bdf-fc37-4842-b1fa-efa7a59e343c")
@@ -955135,6 +958437,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2e9ab6c-5b3f-4f38-aa9a-3f6998f9f52c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1a8bc606-5562-4b88-a780-b5a5210c88c8")
@@ -962224,6 +965538,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "878e02f6-4452-4de9-bdca-0c15a50f152f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/53dc5e30-b70a-4986-adea-951fda72f85d")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -969273,6 +972599,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C1973663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2441eb4d-4ed2-41ad-9be3-c5a5681daaba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1488f83c-72fd-49c5-a84a-875a0c1bbb4a")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -969934,6 +973272,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92112b1e-8415-4f09-b9af-393b75b48256")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/afa5b651-2c30-47dc-add4-6b45c6aafeaa")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -970250,6 +973600,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2680357"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af259226-4d64-42c8-bb25-5da40a79e8a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/a6312bd1-541f-4c64-98d3-7e1e82f7478f")
@@ -971455,6 +974817,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0b73918-721c-4e13-b7da-9b06269f82d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1306ea6b-9438-44bf-af9f-ca82314ed3ca")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -971812,6 +975186,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca9e6001-7f6c-4aaa-b2f0-9adb2f415f9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/bf08096b-4de7-452e-b576-c8c6913f684b")
@@ -979580,6 +982966,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3b12b77-ecbc-49d2-ad44-034f29641c06")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/9f446292-1ce5-4307-972a-61ff491572af")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -983231,6 +986629,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C21189"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf4ea068-c80b-4da6-9da4-d6faf0884a59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/7191468e-3c8f-4f02-ad4f-5e0a2b7e5b5e")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -983977,6 +987387,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e69d702-9dfa-4506-987e-32b0fa3209f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/86c0d197-329f-48d8-bbd7-78122467edad")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -984483,6 +987905,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C309670"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5998f1b8-5a0c-40b2-9dd4-dbc423149e2b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/1e1d761f-b6d2-448f-8833-6e06cecfacdb")
@@ -985215,6 +988649,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C1973663"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5a5a052-486b-4790-8950-919ae5e74abc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/29fc980d-1bd8-4653-9de1-26e2a092fba5")
@@ -986209,6 +989655,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e930c96-0b9f-4dcc-9b4d-05367f31509d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/2b791bc8-a6d2-4218-9c81-9c21364dfd21")
@@ -989469,6 +992927,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 315)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96ba9c85-1fc2-4bc8-8595-a3b92a252cfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/96f8e9b6-67f0-42a1-a7b1-e594e611877f")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -989816,6 +993286,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c50f73c4-7843-4524-ad18-37b434847f3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d9051c40-2623-4cfd-aaf2-8ab905c37724")
@@ -990175,6 +993657,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5140417-8223-4915-85df-0c6f8cb6f981")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/326bcf91-226c-4a77-8c8c-85936467022e")
@@ -997400,6 +1000894,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C24864243"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6b85027-eeb7-468e-a98b-8e16e4796999")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e09f31c4-c2c0-46ee-9fe4-1fb09e2d4c85")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -997957,6 +1001463,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4bfabf8d-083c-4f7e-9d34-46d7569a47e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/9b2b3545-cb59-405b-a086-7af2619594dd")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -998450,6 +1001968,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C24864243"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0cef7dc-d621-4c57-aada-2230441cff2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3c2af0e6-fae2-4e70-9d5a-61e9f8b52a94")
@@ -999007,6 +1002537,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea141afd-45c5-4513-b0aa-b5833aaa660b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c02b5883-ce9f-434b-a7ad-5c5e18a595c8/55b88e60-a551-4271-a54a-160bba922843")
@@ -999697,6 +1003239,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C309670"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "712d41bb-45c0-4fa9-9b96-6e61689261e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/fab919aa-469c-4270-9156-5f27eed2d5f8")
@@ -1000441,6 +1003995,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84016bc5-0e6b-44fc-9679-1dca171a1ef0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/2c425215-8b09-427e-b185-b6ca140406c4")
@@ -1003673,6 +1007239,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C555456"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4c77677-72b1-4a91-9dbb-c551db1af446")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/160af518-5a6a-41a1-8c94-2403ded9d33d")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1005617,6 +1009195,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bec36ffb-5ff1-4567-b4c2-645138f82b91")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/2ee69bae-9142-493a-a974-ccbacf5cd911")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1006718,6 +1010308,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86bd2893-ddf2-416d-873f-25c812507562")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/f01bff69-593a-466a-bd92-0b3bd9fee185")
@@ -1019311,6 +1022913,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C24864243"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fb1ad31-813a-4ddf-96b4-ec3b865dd39a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/696faca9-8245-4578-97b4-b51890734a48")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -1019868,6 +1023482,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f137f16-1756-4b96-96be-96fbbe0006e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/06c4ab4a-7d95-4e6d-8453-295a14ff4edf")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -1020188,6 +1023814,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C548290"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ae2db3fa-906c-471f-8f09-763782dc46dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/6f0aafd2-07de-46f2-a66c-7f8844d9a984")
@@ -1021429,6 +1025067,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1105d85-0bd0-4398-bad7-03ef5f4c3380")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/4145db6e-940b-4a10-9273-4bdbeb9586f2")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -1021773,6 +1025423,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bd0303b-ca0a-47fd-bb7f-5fbd7fa0af6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/3d746330-d610-4831-b269-a682faa0102f")
@@ -1022132,6 +1025794,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fdac242-55b6-412a-8cfa-d7819b34a3e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/dae3b516-14c0-413f-935c-87b2df10e84e")
@@ -1029470,6 +1033144,19 @@
 				(justify left top mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bda2d2ea-fa3b-4d57-b469-77f0cb9cf367")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/4f19f53f-654c-40d3-8539-28ab7b59b45d")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1029827,6 +1033514,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2c8e6e8-e282-4ce7-b347-d423fa5daf49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/baa6f315-b6e6-41ff-a353-419a09ef2fec")
@@ -1036903,6 +1040602,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b067eaf3-24f3-46a4-9141-c310afc076f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/eab098fa-921b-44f9-b5dc-1a40dce93996")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -1037263,6 +1040974,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94cb045f-a557-4960-a3e5-3a6e4edc8ef7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/ae005f40-4c12-4153-9bab-f815e18d7063")
@@ -1045134,6 +1048857,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04643fa0-89e4-41b5-aaa6-0f867ea8b1e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/bba31d54-2cf8-4a20-8c9f-7eb9875bfce7")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -1052349,6 +1056084,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C15525"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd5febe8-2c08-4834-bab4-e16a116fd665")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f93c8eb7-a09d-4333-a81c-c083a138992f")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1059423,6 +1063170,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a39b3892-dd27-4010-9026-353cadd45a67")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/ec9f2c26-7954-4137-9ebd-48c0ef7e1537")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1059780,6 +1063539,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "46ab46cc-64f2-4bea-998b-e5886b0a663e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/22b8971a-6e69-4dc0-9b27-bd740d550ff5")
@@ -1066869,6 +1070640,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307454"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0233d535-4f19-4bd8-8644-52e729eb94d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/498c2e03-0fd6-4330-9cb1-e632f8b02dbf")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1073943,6 +1077726,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29cfbd8a-903d-4511-b004-8e855e3ddd7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/bc66c342-a1fb-43ab-ac4e-f93333e49172")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1074300,6 +1078095,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc8b8bfe-75b9-45c8-a450-e51cad15485a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/0b1434a9-956f-4864-bde7-9a250f5a0354")
@@ -1081995,6 +1085802,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e5801b4-b32a-46ac-9868-eefce10d20d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/e1a1fa1e-fa33-47b3-9d0f-4e708c2a0876")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1082339,6 +1086158,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C11512"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ceb6e11-387c-4ba7-95c3-72a4ae85aa70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/54d5150b-3003-46bb-9917-7672b5ff7454")
@@ -1082698,6 +1086529,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e97603f-bfca-44de-9588-f213d5e743a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/1c5cb19e-d593-4db5-b402-9a8c38f9539a")
@@ -1089774,6 +1093617,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5249cc82-905e-4682-abf1-c32217d7eba0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1cb3f842-0108-4535-9169-8918ba89062f")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1090118,6 +1093973,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e9b8be8-fe68-45ca-832e-9d6fa4532205")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/ed711fa1-3b7f-4dbf-b655-cf759ec8f6e6")
@@ -1090823,6 +1094690,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2c8b657-ded7-487e-a164-88a93789d083")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/c8ea5769-2089-4a49-b80d-1e72a1f0893a")
@@ -1097912,6 +1101791,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc184815-5837-41ae-8bfb-bdd6ade8af5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/55471c89-ead1-44b6-93fb-9eaf1d14c6e6")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1098264,6 +1102155,19 @@
 					(thickness 0.15)
 				)
 				(justify right top mirror)
+			)
+		)
+		(property "LCSC" "C25126"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "baf703be-a5c7-4437-982e-dea32960f400")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b40db3f0-b376-474b-a28c-0d36b02862bf")
@@ -1098626,6 +1102530,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1df0582-2572-4549-823b-0acfb7ffdf58")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/261a3034-b9ed-406b-9c31-df2769612ff3")
@@ -1099904,6 +1103820,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54285b14-ee96-4d48-905e-73da0bc10425")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/b67bd633-3517-44bd-b97b-f01fdd0d981a")
@@ -1106980,6 +1110908,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4a78a8de-9793-4617-b5f1-d106b7a6fea7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/f0ddaf7a-5924-4667-b0da-bb751450ca9f")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1107513,6 +1111453,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ffc15c5-465e-4b97-8220-371a7eee8484")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/71efe142-1b6f-49f8-935b-77afbe7eac6f")
@@ -1114589,6 +1118541,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fc7ed71-b2cf-46ad-9fab-bc9073c48b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/b51887fe-49e9-4c2e-a88c-c6396e8751ab")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -1115536,6 +1119500,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C87910"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edd159c6-d601-4019-8108-6785d8b828da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/89978876-28dd-43f9-8a57-feebfe39914b")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1116195,6 +1120171,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1df96e8-06fd-40dc-ad7f-3b0ec85cb938")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/5554eef2-09e8-4e84-8279-6fedf9a034fa")
@@ -1117118,6 +1121106,19 @@
 				(justify right top mirror)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0935af24-7198-4a73-8495-be5809a81bdc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b5983047-1ac3-4b0c-8add-f61bfff463f4")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1117465,6 +1121466,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e66e64ce-3f1f-4da1-979e-0ad5ae8b3a49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c02b5883-ce9f-434b-a7ad-5c5e18a595c8/585cc0c0-274f-43f4-8446-f960e3e04e73")
@@ -1117824,6 +1121837,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3e57bb2-4d4e-44f4-adb0-746833595cca")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/7dfc140c-291d-4228-9b40-1014c8e41ad0")
@@ -1125910,6 +1129935,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C24864243"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f5bb987-1f30-4bf9-82ea-27953bc7015f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/7446b054-2335-4884-907a-6073ce074c81")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1126437,6 +1130474,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C160404"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09504144-765c-43e9-b845-84a7bd6deda0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/e252d6f1-7ffb-4dd1-88f4-de1220619e2a")
@@ -1130964,6 +1135013,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5028b6ca-2a25-41f3-bf75-c71d9cb639a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/601de126-53c3-487f-84a3-3c61062577d7")
@@ -1138051,6 +1142112,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2858031"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74191a41-805a-4aa6-8d45-554230729d07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1480405a-c643-4438-a90d-7a7f7a084e72")
@@ -1145276,6 +1149349,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C128629"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca685657-72ab-4fd6-bd75-fa8015ca487e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/dae1a918-cbc9-4359-8964-7ea893c748a8")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1146267,6 +1150352,19 @@
 					(thickness 0.15)
 				)
 				(justify left top mirror)
+			)
+		)
+		(property "LCSC" "C146367"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f7e89712-f54b-40ba-a5a4-73e0547f165b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b9310f10-a3ca-49e5-ad7c-6e0ef2853c94")
@@ -1148348,6 +1152446,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea7b0481-8780-4777-ad41-d6aae0c578ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/9b5ac58c-b264-4520-8ecb-07c8234ecd35")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1148694,6 +1152804,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c36219f-4a08-4be7-a55b-e216f061c619")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/22c14574-bb3d-4710-94ce-df173c972f38")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1149012,6 +1153134,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C81353"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "853f2429-e827-426c-abe3-d2219b11c278")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/79bc5032-ae2f-4a40-a8ed-dcf88ede826f")
@@ -1152231,6 +1156365,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cbe1949-82f3-499b-a3ee-9c370b813087")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/1c73df9c-c0c3-4ee0-a698-4fc31fe4bab1")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1153076,6 +1157222,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C391643"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3496d232-92d5-42e1-b21e-f400aafb7df8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/6df17882-4734-4609-852b-809b787e4266")
@@ -1154299,6 +1158457,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25100"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "382a6904-89ef-4317-8147-1f921b6febf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/b482b153-5c20-4101-8b2a-41c781039f05")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1154643,6 +1158813,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "524befb5-293b-47f5-9c7d-2d573985f5aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/07e9fabb-6a80-43dc-9c35-20ba68aeacaa")
@@ -1155002,6 +1159184,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "441741ac-2cac-4d27-bf26-7a8e0d0f8850")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/57618453-fa78-4de5-a71f-1cef1fa8281b")
@@ -1162982,6 +1167176,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C3020560"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2aafddc-a876-4176-855b-021b7919b3b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/9f587ac9-82db-4b4c-a382-289e69f967fd")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1170059,6 +1174265,19 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d8656720-60a4-47f5-ba1b-08698941affd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3315149c-27ea-4048-93f9-ef80c3749622")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1170406,6 +1174625,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 225)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b087fa3c-7007-4ec0-9b27-b4a311163fc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/ac8eac40-a409-4bfe-adda-8c0195183bae")
@@ -1171845,6 +1176076,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5ecc1f2-7454-4a15-b688-55cc1ffb8db3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/b5d62229-e92b-4f29-a837-e6244ed15761")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1172379,6 +1176622,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5ca4c64-2e56-4a8d-881e-a9d4942f8233")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/7f034bb3-84fb-453c-bd41-27f842ddc1d0")
@@ -1178793,6 +1183048,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C2680357"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36205f2b-e8e8-4f3c-8a65-3ccd6fdc8630")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/313d871e-aece-4d97-af92-4fe1b84ee161")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1180321,6 +1184588,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae087103-5571-4468-863b-da06bed0d9ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/ee9d6b96-aeec-4ddc-9fc9-6fff8bd4d0e0")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1181207,6 +1185486,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18b96ed8-7e47-490d-ba61-7277d880ffb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/3dc79144-e907-4182-a7d0-abfc4d72462e")
@@ -1190128,6 +1194419,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55259f08-bdbd-40a6-8684-038ec0e9e05e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/4538e822-fac4-485f-b578-ba46c14a6cad")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1191180,6 +1195483,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25756"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c057c0e5-939f-442f-a5ad-686d5634bebd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/6643ea46-0dcb-49c4-8578-58137ce03130")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1191883,6 +1196198,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8285b901-f63f-42e7-ab9a-aa0121878b67")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/6ae2b97e-95bf-4a76-84bf-6237d471625a")
@@ -1198972,6 +1203299,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fa40c05-3704-41ab-9d50-8abed9731119")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/1c1c7ff2-43a4-41a4-8793-b114c4932e70")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -1206046,6 +1210385,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25879"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bd0b00b-85f0-46c8-8433-73bf677e172d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/b22d9847-d8db-47e0-88f6-e1f76031d78d")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -1206375,6 +1210726,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C309670"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73fc1a02-1153-4ad7-8efc-a9024dfe6d23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/cff3d34e-6081-4cb8-a76e-6d12d3cafd52")
@@ -1207145,6 +1211508,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02b5dab0-1094-430f-8a2d-439470e83f7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/68c66299-9240-400c-8521-269ad2e54efc")
@@ -1214199,6 +1218574,19 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "45d1967c-28b9-4a6b-bde3-abf365f6fa1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/86085b79-a135-494e-a5ee-de5be9dd04df")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1215074,6 +1219462,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2db46a7-7cd7-4923-a95e-88d02113133d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/891115a8-1c92-4ff5-a495-ed380bbfbdd7")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1215420,6 +1219820,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a744d9b1-2f99-4d73-bdc1-271ea156cddc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/1a2122bc-a6e7-465c-9102-023b94dba5ae")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1215736,6 +1220148,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C221841"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7686d297-1760-44a8-aee1-03d5f9bd7402")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/b1595010-b301-4d1e-be23-a7bd888dc9dc")
@@ -1216987,6 +1221411,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9bb4cc48-c2ed-40e4-8338-1c68184c9512")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/685779f0-00b2-4870-956c-255552aa7099")
@@ -1225326,6 +1229762,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2daa4647-1b82-456d-8165-e0ec5f265ace")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/37238e9f-138e-446e-b882-509c19829f4b")
@@ -1240388,6 +1244836,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8568dec5-e864-4578-97c9-a89cecf283c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/87052b13-3c3e-41a1-ade0-6b297a189c04")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1240767,6 +1245227,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f46b204-b006-4b79-957b-f04bfa74e8b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/9a2a19a8-3823-4071-86ea-73e9eaca9d59")
 		(sheetname "/SoM/")
 		(sheetfile "som.kicad_sch")
@@ -1241133,6 +1245605,19 @@
 					(thickness 0.15)
 				)
 				(justify right top mirror)
+			)
+		)
+		(property "LCSC" "C307441"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "64ceef94-0776-47c0-ad8b-5d6aa7005e35")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/4aeea483-e1fa-4ccf-b0ec-dcae33b3c170")
@@ -1248209,6 +1252694,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94bb240a-d2ae-4bd3-b730-7e20ba643806")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c02b5883-ce9f-434b-a7ad-5c5e18a595c8/f5ee289c-bf27-4220-9a60-428a4ee410a4")
 		(sheetname "/Ethernet/")
 		(sheetfile "ethernet.kicad_sch")
@@ -1248946,6 +1253443,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31832238-7aa9-4808-b0a8-7a3ba85f1e60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/69f89116-fe8f-4167-b604-259bc6597784")
@@ -1251094,6 +1255603,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e37ead4b-aa37-4bae-90e8-b3bc84ba0deb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/9a756e71-c138-45b5-9da2-3c03162489ae")
@@ -1258183,6 +1262704,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b7d664e-9ebe-4b0a-abea-d3327ec0c48c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/ab7f2231-1b6d-4095-b74b-c088aef79993")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1265270,6 +1269803,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b3258598-33ea-4fb9-8033-82caa46f241b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/a4cd9ca1-e93a-4e49-a7c6-56bbfd0cc4a3")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1265627,6 +1270172,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92711d8f-e4d3-47b3-98c1-13d50e02e55e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/6c1e81ae-86e5-4bc3-a0cf-dca5b8f939e6")
@@ -1272716,6 +1277273,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70f65365-8faa-4c0a-8976-9b18b8ca1d94")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/dd976e49-6679-46e8-98ee-edd7bb4b12a8")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1273075,6 +1277644,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c8c70bf-395f-4f1b-9ab2-ce8b783979a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/76708547-329f-4559-89a2-b59518a7a78f")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -1273432,6 +1278013,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9d4b762b-10d5-40e9-8af0-9b218576051d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/73dd37ac-a334-4f31-a310-b5d8c0549055")
@@ -1280495,6 +1285088,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4e265b1-e80b-4703-9e60-2ba8e7323f8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/26255c51-54c3-48ad-b16e-93e0ab5e3dcc")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1283764,6 +1288369,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3624e6ec-c4c2-44b5-a53a-6f72c58ea56a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/3cb229c5-e59d-497c-9336-689afcb51d1d")
@@ -1290840,6 +1295457,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C4125"
+			(at 0 0 45)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4601f7ba-e2bb-46ca-bb36-3139b8369655")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/c216b3bc-8805-42e3-a862-9ade372f1869")
 		(sheetname "/HDMI/")
 		(sheetfile "hdmi.kicad_sch")
@@ -1291189,6 +1295818,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11512"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e0ebbf6-132b-41a2-8279-837301b4d7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/7fab0197-6b22-4c9e-be8c-9ce6596bbbaf")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1291533,6 +1296174,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b092321f-8a38-4f18-b9ae-b57646a724d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/1edb1f04-d700-425f-bf30-01c6d753ce8d")
@@ -1291881,6 +1296534,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7d0e7b8-2540-4ae8-9881-5d7df0573be8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/ec4ea192-dc66-40bb-9975-2616065c0742")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1292201,6 +1296866,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C384558"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c977b29a-23c8-4d03-9c9e-f53dd3b82919")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3b225d9c-f16d-40a8-a184-b5bfe267446f")
@@ -1293709,6 +1298386,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57e13fa0-fb25-4536-a19f-aa0828598f20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/92d90097-be9f-41d4-b1c4-8a19ae5ba185")
@@ -1300798,6 +1305487,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C15525"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1eb540e6-4169-4581-8ddd-d7f951e70786")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/86099e6a-0042-4684-81a7-57746a01e024")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1307885,6 +1312586,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307454"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c30138c1-ef5f-438b-addb-21fcce657cab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/cde41983-2506-452b-b71e-30e97c2b305a")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1314959,6 +1319672,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25100"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d030b19-3b56-453a-84d8-98b92708f630")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/2c757b8f-3189-4eea-9dcb-5b6af3e601e8")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1315651,6 +1320376,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25087"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "028fc3d3-c3d9-447c-a63a-6fe8a2d23992")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/3401ccad-cbbf-4b64-8828-317ee1ea0343")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1316008,6 +1320745,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc8e7894-dc5f-4f3c-95fc-da45fa6408ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/7eb3cdef-a2f8-408a-9bf3-fc1f60673cf1")
@@ -1321708,6 +1326457,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C391643"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33ab1dd8-02ac-4dbf-afcb-e70978df908e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/d2282cca-85bc-4c32-bbca-cedcc066c746")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1322596,6 +1327357,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b510918b-857e-49ba-a43c-766ee372c14c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/f158660a-4398-4119-9c53-ea5219736b71")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1323309,6 +1328082,19 @@
 				(justify right top mirror)
 			)
 		)
+		(property "LCSC" "C25126"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e9ca5a57-37ab-4c21-992e-7c0afbf4ba08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/2a95d95a-65d5-46c9-9514-7e0c588d2477")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1323643,6 +1328429,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a934d5c-c71e-424d-823c-00892701aca2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/bb574bce-0d82-4163-b018-f90ea4070c92")
@@ -1326903,6 +1331701,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a7f9208-7b8c-438b-b7aa-db0df7e42dcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/016be964-d0cb-4442-8cfe-4b1a25f91301")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1327247,6 +1332057,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "914d3a14-c3bf-4ac6-9aec-418814410b5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/3099e6cb-18d5-41d8-b575-05e76c4089ae")
@@ -1328306,6 +1333128,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ea84b87-7139-430b-a842-8ddb3a1cbe15")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/3eab77b7-16c0-45af-9085-7fc450d1eb7c")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1329185,6 +1334019,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "729723db-14aa-42c0-8560-7ed57935ce55")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/16ed19fc-6c43-4fcd-b5ae-a696f67fa1e2")
@@ -1336271,6 +1341117,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a594bf02-b1d5-4fdb-abc5-affd167eef24")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/96e42b5f-6cdb-4e31-844e-77b2c09cd6a2")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1336630,6 +1341488,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03b63f3e-b543-467a-bea9-8d1c6a39571b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/902df1ee-4043-4b81-9500-5a0e3f0bd371")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1336949,6 +1341819,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C1973663"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "252744f1-6d26-4447-9a16-0e9e6c7e3d1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f1c91c32-68fe-4c67-9650-969efa5cee10")
@@ -1337610,6 +1342492,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7caef4ab-b2fd-4a87-a81b-63dc2028e204")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/c02b5883-ce9f-434b-a7ad-5c5e18a595c8/7cbe0e60-a219-4d1a-9fd6-431a604344ca")
@@ -1344699,6 +1349593,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C16772"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d39b22f9-c7a5-47be-8fb8-510477623d86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/6441d394-9b2e-47fb-bbf0-b78593adefad")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1351773,6 +1356679,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b88fbf96-c901-4631-8c43-02c0d27c7096")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/d07eeb1e-4dab-4d06-bc7a-6c8907283133")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1352379,6 +1357297,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C11702"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d18dad08-5d3a-4492-9d8a-30726d7700cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/683d443b-ef5e-43ff-a5dc-2760d9156e3c")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1352695,6 +1357625,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C391643"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4002bf2d-2bdc-4316-a929-d2db1ea31b20")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/fa5b8d3c-acce-4f73-94cb-5b4fb5f71543")
@@ -1353583,6 +1358525,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2687e586-7989-4652-891b-5e3bb8c3c4e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/1f959ca1-7e35-48d4-8829-a5a8166d1945")
@@ -1360659,6 +1365613,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8babee6-1c00-4a57-8c6e-964bc33730f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/bb13b03f-dabe-40bb-b0d7-61b392eaabb6")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1360975,6 +1365941,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2680357"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82f72a2a-4f45-4d1c-a251-4c48677ef6ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/50b66c97-f7ea-4a8e-866b-3e5f3329aa14")
@@ -1362180,6 +1367158,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f6b856c-89cf-4c43-8b6b-e06306f40516")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/2d2e2425-f5de-4c78-aa5b-58241f425a3c")
 		(sheetname "/USB3/")
 		(sheetfile "usb3.kicad_sch")
@@ -1362713,6 +1367703,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25657adf-9547-4cad-9b55-a833fd2c5b1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/6dfb2e37-58b9-45f2-9252-3651aa7d1b2f")
@@ -1369789,6 +1374791,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2acee600-0048-4eee-8e10-af6cd05e90d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/74a9a326-0c9a-444f-822a-6ebb7de10238")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1370133,6 +1375147,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db92c632-8767-419f-82a6-331bff8b6044")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/e6e9976b-3b68-4e04-bf6c-900c8edc0873")
@@ -1370492,6 +1375518,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C96446"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22be0e5b-b6b3-4d22-bdcf-b0c180a12cd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/697b6a71-e53f-42e3-b48a-9d120d45ad10")
@@ -1376220,6 +1381258,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a52bb9c-bdb4-4d15-baa2-1449ea6ffc51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/353717de-b5a3-4cd0-b792-f9433922f0c8")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1376539,6 +1381589,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C87910"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d64b004-f747-48df-98d3-0aaf1204f81a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/48dc7bcf-c3fe-4bb4-a045-e4bc8a9ae6bd/c48c96cb-1148-4cad-a59d-2a99a76804d0")
@@ -1377538,6 +1382600,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C4710843"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0eeefccf-a675-4b32-a735-6c2134d47f84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/8c3b3224-3c1d-4a32-adb9-646cda117a74")
@@ -1386322,6 +1391396,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C96446"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b9484ee-b16c-4d3c-bb55-2ebfa6c6d86d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/8fd9232a-2564-493c-beb2-ff1b0fa23a7f")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1392020,6 +1397106,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C2652332"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bc62351-837c-43a3-bd2e-9946e50b7727")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/4fec8e9f-b1fd-42e4-b258-5ea1463cb2e2")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1392590,6 +1397688,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "646823d2-84ee-4385-9923-9bf89c3dd908")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/7f9f3b83-1854-41ef-aebe-eb726bbb0bac")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1392949,6 +1398059,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c59fd302-4b67-435c-9e0d-827230b9530d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/836d8402-a025-4317-bd3c-4561d79c3c4b")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1393300,6 +1398422,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C125093"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f936bb6c-9482-4f18-95cb-73d0216b1dab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/d4877b20-6a6b-4b37-bc9b-7e8244463129")
@@ -1396534,6 +1401668,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C3001604"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "176e9b16-630d-4d9d-8601-0b30707612f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/655f7214-bc35-4a83-bb95-a791e57f1d04")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1397162,6 +1402308,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5fbb148-039f-46e1-81fc-5881ba23dec8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/723de9a9-a18f-4391-b611-979d76f48873")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1397519,6 +1402677,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05ed6673-17fc-4d58-8fe2-f4ff1f32d0a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/349d1aac-00c0-4acc-89a8-b007a5c6a5f5")
@@ -1404608,6 +1409778,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C253507"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3b71ee3-05f1-4828-ae81-04b54091104f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d920d422-b3f0-4ace-be92-641ab08359f7")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1404985,6 +1410167,18 @@
 					(thickness 0.15)
 				)
 				(justify right bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45952754-4a80-4646-ae96-fcc778e3e2a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/90674425-3413-4b1e-955a-3e49b7fe4616")
@@ -1412061,6 +1417255,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dde4668-a91f-4ed8-a4cb-987ef9e9b19c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e3b6b24b-2e9c-496a-a74a-8f174b8b1c81")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1412553,6 +1417759,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C892821"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "889e7790-13ec-476c-a1cc-30ffc0cd7514")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/248af3ca-5fc9-47de-8474-12b500deba43")
@@ -1414398,6 +1419616,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "822b0420-c344-4eba-adcb-c9a7baf91ec2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/7b78133e-8324-4ece-bd75-d1f15acd7a21")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1415640,6 +1420870,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "707cd9d4-99c1-4538-9903-1178b5776deb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/babc2037-94f2-44b3-b089-1603e818a8b4")
@@ -1422716,6 +1427958,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25117"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2657810d-1117-46aa-b7e4-2911d239af51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/9ea4b6ed-f02e-40b8-bac3-36d087398a9a")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1423073,6 +1428327,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "014089de-5314-4823-a3c0-4752e66c6fd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/51632ec5-dc15-4b1a-b3e1-134544d41469")
@@ -1430136,6 +1435402,18 @@
 				(justify right bottom mirror)
 			)
 		)
+		(property "LCSC" "C125093"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6986db57-3ec5-4e8a-909c-1b75ddb6bae4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/e71ea9e4-9ec1-4e01-83da-8d938be9dc63")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1433372,6 +1438650,19 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C3662807"
+			(at 0 0.045 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ba24d347-f9bb-4efb-91dd-50194f7af87e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f29ab61c-d18d-4ba9-98af-242d5d3cd0fd")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1434720,6 +1440011,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C87910"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1339f924-0f22-41b1-9bae-54b119e41b40")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/08251405-cf04-4050-a350-cd723039478a")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1435379,6 +1440682,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "887556d6-548d-4b18-857e-98971566ee6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/68b67bb9-703f-4397-bb09-4d44d3a917ad/722f9eee-0c91-4f33-b145-64d26233af6d")
@@ -1442812,6 +1448127,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C2858031"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36ae46b0-52bb-41ae-a0b9-534c623ba801")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/920552fc-e8b4-46a7-8ff7-d6a0478ea6c3")
@@ -1450606,6 +1455933,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b55a5779-1ae8-4a19-b124-38ad789dc486")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/06a1e578-5391-4601-84a6-52818ee8ab00")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1450963,6 +1456302,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ca1d9a7-1c5b-43db-898d-a176520c0382")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/af07825a-8034-48e9-ab1a-2cc60d87c71c")
@@ -1458012,6 +1463363,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C7496631"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "277f6fec-ffa9-4e43-a562-23dc2892ad05")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/ca45c013-441f-4468-834e-a2e0d8b1c8e3")
 		(sheetname "/M.2/")
 		(sheetfile "m-2.kicad_sch")
@@ -1458618,6 +1463981,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e769c34-970a-48d0-b421-4423a80bb9bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/2c8cf3ad-9ff4-41b1-93a5-8af6a3878798")
 		(sheetname "/CSI/")
 		(sheetfile "csi.kicad_sch")
@@ -1458975,6 +1464350,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "495d4481-9680-4c35-b321-e160ec14a797")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/85373dd1-b06e-4851-a8f1-ad6e8877d70a")
@@ -1466064,6 +1471451,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aaad9c3e-d70a-4cfe-823b-9e91a720b6ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/a37d3ee1-6c3e-491a-8c35-02c9829bb253")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1473138,6 +1478537,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "319488c1-f894-4f67-a9ac-7054a39ab497")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/71a4a79d-13dc-47ce-994f-181dd4a9e752")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1473510,6 +1478921,19 @@
 					(thickness 0.15)
 				)
 				(justify right top mirror)
+			)
+		)
+		(property "LCSC" "C45783"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3a6cfd48-07d5-4651-8449-1b81762af54d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/8ac16f2e-104b-47fb-9f27-1a91a2085681")
@@ -1479610,6 +1485034,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a157f6c4-7f97-4d36-a6e9-9030d952effe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/a021910d-0252-4b81-88eb-e467095b3d62")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1479967,6 +1485403,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a7d512d-75ac-43dc-831e-9bab4f8560a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/8161d945-5864-43d7-8197-061df5f04897/c7ec75b0-dda0-4090-9295-67636a9fa58d")
@@ -1480328,6 +1485776,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "307dd3de-3f38-4801-9610-784c952ca731")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/8062c31a-b67c-434f-8bfb-e338bd9778fe")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1480672,6 +1486132,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C25087"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d803692-6fb9-4f35-81c9-3b5a2c653796")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/d44ff52b-f785-4f4d-9ba6-5bf01bc516c2")
@@ -1481031,6 +1486503,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C15525"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b44b16b-0565-413d-878c-a5ac624cdab6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/f8430f7f-1abb-4b1f-91fd-d4a40e6a759e")
@@ -1488295,6 +1493779,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b5fd0f2-28f3-4478-a957-1d977f2623c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/bba124d8-5696-4d6d-8e4f-8dbbfcb6a2b0")
@@ -1495821,6 +1501317,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2eef369a-7f62-42d5-9022-62d2f2b3f27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/1ca592ae-9a40-4e0a-bfaf-c677c783654c")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1502880,6 +1508388,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C309670"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e95845ee-7977-4608-b260-96afa2fd8174")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2c0f9a7-dbaa-401b-8614-57eda30161fa/f909a40e-26b6-42a2-afe1-3ea7ce853e21")
 		(sheetname "/Peripherals/")
 		(sheetfile "peripherals.kicad_sch")
@@ -1504215,6 +1509735,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307454"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f789afce-8d8b-41b8-815a-103fecaecba7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/d5aee3d6-4259-40a8-9bdd-98cda43b13c3")
@@ -1511481,6 +1517013,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C17168"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a91c327-a274-4e5f-883d-326498c957b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/0e151d42-bc0a-4a2c-ae7b-d0e3cdf75af2")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1511838,6 +1517382,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb1a13ef-2123-4a63-b494-84ce5c244328")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/74489b5f-faab-4d0f-b844-94a09965eefb/66365818-d38d-4f15-9538-f92bef48d6c0")
@@ -1518927,6 +1524483,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C307331"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4ae5b2e-ef52-4d3c-be1c-5b4bb372f6ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/0b18c32b-db0d-44a1-a7a6-b6a3565cc7e9")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1526001,6 +1531569,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abf2c625-7afb-4432-b4e3-30f1023b9a5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/075f7cb8-30d9-4079-936f-24614708d018")
 		(sheetname "/Supply/")
 		(sheetfile "supply.kicad_sch")
@@ -1526358,6 +1531938,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8072b0ac-2671-4169-b91b-370e58cf57b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/41d8b114-08d9-401f-9e4d-c909a6d0b03e/e70f8384-e658-4071-8b0b-4fe732d9e0fa")
@@ -1533406,6 +1538998,18 @@
 				(justify left bottom mirror)
 			)
 		)
+		(property "LCSC" "C2156209"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54ba493a-e98a-4112-8b6a-8252f4647f3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ea236701-ba50-4026-b890-5436b3eb8139/7300582f-577a-43fa-88a0-035ac52dcd2f")
 		(sheetname "/USB Debug, DP/")
 		(sheetfile "usb.kicad_sch")
@@ -1537787,6 +1543391,18 @@
 					(thickness 0.15)
 				)
 				(justify left bottom mirror)
+			)
+		)
+		(property "LCSC" "C146367"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27faf8b1-f404-479d-a583-c0db578af0c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
 			)
 		)
 		(path "/59bef8df-3171-4033-8c33-797c4a36c09c/d1f64a09-8739-488b-8e0f-0d5b352d99e0")
