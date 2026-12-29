@@ -49865,6 +49865,10 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C1525"
+		  (at 207.645 142.875 90)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "C_100n_0402"
 			(at 196.85 162.56 0)
 			(hide yes)
